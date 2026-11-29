@@ -18,7 +18,7 @@ export const es = {
   'home.hero.title': 'El momento de invertir en Guatemala es',
   'home.hero.highlight': 'ahora',
   'home.hero.subtitle': 'Te acompañamos en cada etapa de tu inversión con servicios especializados y el respaldo institucional que necesitas para crecer.',
-  'home.hero.download': 'Descarga nuestro Paquete de Bienvenida al Inversionista',
+  'home.hero.download': 'Descargar Guía del Inversionista',
   'home.hero.contact': 'Habla con un asesor',
   'home.hero.badge': 'El momento',
   'home.hero.line1': 'de invertir en',
@@ -32,7 +32,7 @@ export const es = {
 
   'home.hero.videoCaption': 'Video institucional: Descubre por qué Guatemala es tu mejor destino de inversión',
   'home.advantages.badge': '🇬🇹 Ventajas Competitivas',
-  'home.advantages.title': '¿Por qué Guatemala?',
+  'home.advantages.title': '¿Cómo invertir en Guatemala?',
   'home.advantages.subtitle': 'Conoce todo lo que necesitas para invertir y operar en Guatemala: desde cómo iniciar operaciones hasta el marco legal, laboral, tributario y comercial.',
   'home.advantages.featured': 'Destacado',
   'home.advantages.operations.title': '¿Cómo iniciar operaciones en Guatemala?',
@@ -69,6 +69,7 @@ export const es = {
   'home.factsheet.heading': 'más detalles?',
   'home.factsheet.subtitle': 'Descarga nuestro Paquete de Bienvenida al Inversionista con datos actualizados y análisis detallado',
   'home.factsheet.download': 'Descarga nuestro Paquete de Bienvenida al Inversionista',
+  'home.factsheet.downloadProfile': 'Descargar perfil de País',
   'home.map.title': 'Guatemala: Inversión Extranjera Directa en cifras',
   'home.map.subtitle': 'Consulta la evolución de la Inversión Extranjera Directa en Guatemala, la economía más grande de Centroamérica',
   'home.map.boxTitle': 'Dashboard de Inversión Extranjera Directa',
@@ -316,6 +317,7 @@ export const es = {
   'resources.chipStudy.description': 'Estudio preliminar que sustenta la estrategia Ruta del Chip Guatemala.',
   'resources.sector.description': 'Ficha sectorial con oportunidades, ventajas y datos clave del sector.',
   'resources.legal.description': 'Documento del marco legal e incentivos para invertir en Guatemala.',
+  'resources.specialRegimes.description': 'Documento de regímenes especiales de fomento a la inversión en Guatemala.',
   'resources.institutional.description': 'Documento institucional de ProGuatemala para el inversionista.',
   'resources.subfilter.label': 'Mostrar:',
   'resources.tools.title': 'Herramientas Digitales',
@@ -395,6 +397,7 @@ export const es = {
 
   'sectorDetail.potential.veryHigh': 'Potencial Muy Alto',
   'sectorDetail.potential.high': 'Potencial Alto',
+  'sectorDetail.potential.mediumHigh': 'Potencial Medio-Alto',
   'sectorDetail.potential.medium': 'Potencial Medio',
 
   // Sector carousel & modal
@@ -407,6 +410,15 @@ export const es = {
   'carousel.title.medium': 'Sectores de Mediano Plazo',
   'carousel.title.long': 'Sectores de Largo Plazo',
   'carousel.count': 'sectores priorizados con oportunidades de inversión',
+  'carousel.filterTitle': 'Filtrar por Horizonte Temporal',
+  'carousel.filterSubtitle': 'Selecciona el plazo de implementación para ver los sectores correspondientes',
+  'carousel.stat.income': 'Ingreso',
+  'carousel.stat.jobs': 'Empleos',
+  'carousel.stat.growth': 'Crecimiento',
+  'carousel.sheet': 'Ficha',
+  'carousel.showing': 'Mostrando',
+  'carousel.outOf': 'de',
+  'carousel.sectorsWord': 'sectores',
   'sectorModal.revenue': 'Ingresos 2024',
   'sectorModal.jobs': 'Empleos 2024',
   'sectorModal.growth': 'Crecimiento Interanual',
@@ -416,6 +428,8 @@ export const es = {
   'sectorModal.advantages': 'Ventajas Competitivas',
   'sectorModal.contact': 'Contacto del sector',
   'sectorModal.official': 'Fuente: Banco de Guatemala',
+  'sectorModal.horizon': 'Horizonte',
+  'sectorModal.download': 'Descargar Ficha Completa',
 
   // Contact modal
 
@@ -455,6 +469,9 @@ export const es = {
   'rutaChip.becas.onePager': 'One Pager Ecosistema de Becas',
   'rutaChip.becas.manual': 'Manual Ecosistema de Becas',
   'rutaChip.applications.title': 'Aplicaciones',
+  'rutaChip.apps.wearables': 'Wearables',
+  'rutaChip.apps.agrotech': 'Agrotech',
+  'rutaChip.apps.sensors': 'Sensores',
   'rutaChip.future.title':
     'Guatemala se prepara para un futuro en donde la tecnología es el hilo conductor',
   'rutaChip.future.body1':

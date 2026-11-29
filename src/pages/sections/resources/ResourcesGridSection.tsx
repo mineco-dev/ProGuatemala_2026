@@ -77,7 +77,10 @@ export default function ResourcesGridSection({ resources }: ResourcesGridSection
               tabIndex={0}
               style={{ maxHeight: PANEL_MAX_HEIGHT }}
               onScroll={syncScrollHint}
-              className="overflow-y-auto overscroll-contain rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
+              // Sin `overscroll-contain`: al tocar el tope/fondo del panel la
+              // rueda encadena al scroll de la pagina en lugar de quedarse
+              // atrapada dentro del catalogo.
+              className="overflow-y-auto rounded-xl focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500"
             >
               <div ref={gridRef} className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 {resources.map((resource, index) => {

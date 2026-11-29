@@ -59,14 +59,14 @@ export const statistics: Localized<Statistic[]> = {
       label: 'GOODS EXPORTS',
       value: 'US$ 15,592.7',
       suffix: 'million',
-      badge: '+7.1% year over year',
+      badge: '+7.1% vs. prior year',
       subtitle: '2025',
     },
     {
       label: 'SERVICES EXPORTS',
       value: 'US$ 4,888.2',
       suffix: 'million',
-      badge: '+4.8% year over year',
+      badge: '+4.8% vs. prior year',
       subtitle: '2025',
     },
     {

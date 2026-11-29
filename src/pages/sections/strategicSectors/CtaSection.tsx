@@ -30,7 +30,7 @@ export default function CtaSection() {
           <div className="flex justify-center">
             <a
               href={CONTACT_MAILTO}
-              className="border border-white text-white hover:bg-white hover:text-sector-6 font-semibold px-8 py-4 rounded-lg transition-all duration-200 flex items-center justify-center"
+              className="border border-white text-white hover:bg-white hover:text-primary-500 font-semibold px-8 py-4 rounded-lg transition-all duration-200 flex items-center justify-center"
             >
               {t('sectors.cta.specialist')}
               <ArrowRight className="w-5 h-5 ml-2" />

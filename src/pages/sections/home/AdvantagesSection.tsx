@@ -11,7 +11,7 @@ function splitTitle(title: string): [string, string] {
 }
 
 export default function AdvantagesSection() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
 
   return (
     <section
@@ -39,6 +39,9 @@ export default function AdvantagesSection() {
           {guatemalaAdvantages.map((advantage, index) => {
             const [firstWord, restWords] = splitTitle(t(advantage.titleKey));
             const Icon = advantage.icon;
+            // PDF del idioma activo; si falta, se usa el otro idioma y, si no
+            // hay ninguno, se oculta el boton "Conoce mas".
+            const docUrl = advantage.docUrl[language] ?? advantage.docUrl.es ?? advantage.docUrl.en;
 
             return (
               <motion.div
@@ -75,17 +78,19 @@ export default function AdvantagesSection() {
                   ))}
                 </ul>
 
-                <a
-                  href={advantage.docUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`${t('common.learn-more')}: ${t(advantage.titleKey)}`}
-                  className="mt-auto inline-flex items-center gap-2 self-start rounded-full px-5 py-2.5 text-xs font-bold uppercase tracking-wider transition-all duration-300 hover:gap-3"
-                  style={{ background: advantage.iconBg, color: '#11223B' }}
-                >
-                  {t('common.learn-more')}
-                  <ArrowRight className="w-4 h-4" />
-                </a>
+                {docUrl && (
+                  <a
+                    href={docUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${t('common.learn-more')}: ${t(advantage.titleKey)}`}
+                    className="mt-auto inline-flex items-center gap-2 self-start rounded-full px-5 py-2.5 text-xs font-bold uppercase tracking-wider transition-all duration-300 hover:gap-3"
+                    style={{ background: advantage.iconBg, color: '#11223B' }}
+                  >
+                    {t('common.learn-more')}
+                    <ArrowRight className="w-4 h-4" />
+                  </a>
+                )}
               </motion.div>
             );
           })}

@@ -37,8 +37,8 @@ export const dashboards = {
 
   /** Comparativo regional (Guatemala vs. Region). Se usa en por que Guatemala. */
   regionalComparison: {
-    es: 'Indicadoreseconmicosdelaregin/Portada',
-    en: 'RegionalEconomicIndicator/Portada',
+    es: 'Indicadoreseconmicosdelaregin/inicio',
+    en: 'RegionalEconomicIndicator/Inicio',
   },
 } satisfies Record<string, DashboardViz>;
 

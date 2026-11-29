@@ -57,7 +57,7 @@ type OnePagerKey = keyof typeof onePagers;
 /** One pager general con su categoria y titulo por idioma. */
 interface GeneralDoc {
   key: OnePagerKey;
-  category: 'institutional' | 'legal';
+  category: 'institutional' | 'legal' | 'special_regimes';
   title: Localized<string>;
 }
 
@@ -101,17 +101,17 @@ const GENERAL_DOCS: GeneralDoc[] = [
   },
   {
     key: 'freeZones',
-    category: 'legal',
+    category: 'special_regimes',
     title: { es: 'Zonas francas', en: 'Free zones' },
   },
   {
     key: 'zdeep',
-    category: 'legal',
+    category: 'special_regimes',
     title: { es: 'ZDEEP (Decreto 30-2008)', en: 'ZDEEP (Decree 30-2008)' },
   },
   {
     key: 'maquilaLaw',
-    category: 'legal',
+    category: 'special_regimes',
     title: { es: 'Ley de Maquila (Decreto 29-89)', en: 'Maquila Law (Decree 29-89)' },
   },
 ];
@@ -120,6 +120,7 @@ const GENERAL_DOCS: GeneralDoc[] = [
 interface GeneralDescriptions {
   institutional: string;
   legal: string;
+  special_regimes: string;
 }
 
 /** One pagers generales e incentivos legales publicados en el idioma activo. */

@@ -35,8 +35,12 @@ const GALLERY_FILES = [
   '184A1353_compressed.jpg',
 ];
 
-/** Etiquetas cortas de las aplicaciones (videos 3-5). */
-const APP_LABELS = ['Wearables', 'Agrotech', 'Sensores'];
+/** Claves de las etiquetas cortas de las aplicaciones (videos 3-5). */
+const APP_LABEL_KEYS = [
+  'rutaChip.apps.wearables',
+  'rutaChip.apps.agrotech',
+  'rutaChip.apps.sensors',
+] as const;
 
 export default function RutaDelChipSection() {
   const { t, language } = useLanguage();
@@ -216,7 +220,7 @@ export default function RutaDelChipSection() {
                   </span>
                 </div>
                 <h4 className="text-xl font-bold text-center text-primary-500 py-5">
-                  {APP_LABELS[index]}
+                  {t(APP_LABEL_KEYS[index])}
                 </h4>
               </button>
             ))}

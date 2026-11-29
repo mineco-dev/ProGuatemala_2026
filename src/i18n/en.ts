@@ -18,7 +18,7 @@ export const en = {
   'home.hero.title': 'The time to invest in Guatemala is',
   'home.hero.highlight': 'now',
   'home.hero.subtitle': 'We accompany you at every stage of your investment with specialized services and the institutional support you need to grow.',
-  'home.hero.download': 'Download our Investor Welcome Package',
+  'home.hero.download': 'Download Investor Guide',
   'home.hero.contact': 'Talk to an advisor',
   'home.hero.badge': 'The time',
   'home.hero.line1': 'to invest in',
@@ -33,7 +33,7 @@ export const en = {
   // Home Section
   'home.hero.videoCaption': 'Institutional video: Discover why Guatemala is your best investment destination',
   'home.advantages.badge': '🇬🇹 Competitive Advantages',
-  'home.advantages.title': 'Why Guatemala?',
+  'home.advantages.title': 'How to invest in Guatemala?',
   'home.advantages.subtitle': 'Everything you need to invest and operate in Guatemala: from how to start operations to the legal, labor, tax, and trade framework.',
   'home.advantages.featured': 'Highlight',
   'home.advantages.operations.title': 'How to start operations in Guatemala?',
@@ -57,7 +57,7 @@ export const en = {
   'home.advantages.trade.detail2': 'Reciprocal Investment Promotion and Protection Agreements in force',
   'home.advantages.trade.detail3': 'Treaties and agreements at other stages: signed but not yet in force, and under negotiation',
   'home.advantages.tax.title': 'Tax obligations',
-  'home.advantages.tax.detail1': 'Registration with the Superintendence of Tax Administration',
+  'home.advantages.tax.detail1': 'Superintendence of Tax Administration Registration',
   'home.advantages.tax.detail2': 'Value Added Tax (VAT)',
   'home.advantages.tax.detail3': 'Income Tax (ISR)',
   'home.hotspots.scalability': 'Scalability',
@@ -70,6 +70,7 @@ export const en = {
   'home.factsheet.heading': 'more details?',
   'home.factsheet.subtitle': 'Download our Investor Welcome Package with updated data and detailed analysis',
   'home.factsheet.download': 'Download our Investor Welcome Package',
+  'home.factsheet.downloadProfile': 'Download the country profile',
   'home.map.title': 'Guatemala: Foreign Direct Investment in Figures',
   'home.map.subtitle': 'Explore the evolution of Foreign Direct Investment in Guatemala, the largest economy in Central America',
   'home.map.boxTitle': 'Foreign Direct Investment Dashboard',
@@ -220,7 +221,7 @@ export const en = {
   'services.includes': "What's included?",
   'services.contactAdvisor': 'Contact an advisor',
   'services.benefits.title': 'Why choose our services?',
-  'services.benefits.subtitle': 'Unique advantages we offer investors',
+  'services.benefits.subtitle': 'Unique advantages we offer to investors',
   'services.cta.title': 'Ready to get started?',
   'services.cta.subtitle': 'Our team of experts is available to support you from day one. Get in touch for free personalized support.',
   'services.cta.consult': 'Request support',
@@ -291,7 +292,7 @@ export const en = {
   // Resources
   'resources.hero.title': 'Resource',
   'resources.hero.highlight': 'Center',
-  'resources.hero.subtitle': 'Access guides, reports, studies, Ruta del Chip documents and digital tools to inform your investment decisions',
+  'resources.hero.subtitle': 'Access guides, reports, studies, Chip Route documents and digital tools to inform your investment decisions',
   'resources.hero.explore': 'Explore resources',
   'resources.hero.guides': 'Download guides',
   'resources.newsletter.title': 'Stay Updated',
@@ -313,10 +314,11 @@ export const en = {
   'resources.catalog.label': 'Resource catalog',
   'resources.empty.title': 'No resources found',
   'resources.empty.subtitle': 'Try changing the filters or the search term',
-  'resources.chip.description': 'Official document and infographic from the Ruta del Chip Guatemala strategy.',
-  'resources.chipStudy.description': 'Preliminary study underpinning the Ruta del Chip Guatemala strategy.',
+  'resources.chip.description': 'Official document and infographic from the Chip Route Guatemala strategy.',
+  'resources.chipStudy.description': 'Preliminary study underpinning the Chip Route Guatemala strategy.',
   'resources.sector.description': 'Sector brief with opportunities, advantages and key figures for the sector.',
   'resources.legal.description': 'Legal framework and incentives document for investing in Guatemala.',
+  'resources.specialRegimes.description': 'Special investment-promotion regimes document for investing in Guatemala.',
   'resources.institutional.description': 'ProGuatemala institutional document for investors.',
   'resources.subfilter.label': 'Show:',
   'resources.tools.title': 'Digital Tools',
@@ -350,7 +352,7 @@ export const en = {
   // Press
   'press.hero.title': 'Press',
   'press.hero.highlight': 'Room',
-  'press.hero.subtitle': 'Articles and columns from ProGuatemala on investment, strategic sectors and the Ruta del Chip, published on the MINECO portal.',
+  'press.hero.subtitle': 'Articles and columns from ProGuatemala on investment, strategic sectors and the Chip Route, published on the MINECO portal.',
   'press.readArticle': 'Read article',
   'press.viewMore': 'See more on MINECO',
 
@@ -396,6 +398,7 @@ export const en = {
 
   'sectorDetail.potential.veryHigh': 'Very High Potential',
   'sectorDetail.potential.high': 'High Potential',
+  'sectorDetail.potential.mediumHigh': 'Medium-High Potential',
   'sectorDetail.potential.medium': 'Medium Potential',
 
   // Sector carousel & modal
@@ -408,6 +411,15 @@ export const en = {
   'carousel.title.medium': 'Medium-Term Sectors',
   'carousel.title.long': 'Long-Term Sectors',
   'carousel.count': 'prioritized sectors with investment opportunities',
+  'carousel.filterTitle': 'Filter by Time Horizon',
+  'carousel.filterSubtitle': 'Select the implementation timeframe to see the corresponding sectors',
+  'carousel.stat.income': 'Income',
+  'carousel.stat.jobs': 'Jobs',
+  'carousel.stat.growth': 'Growth',
+  'carousel.sheet': 'Sheet',
+  'carousel.showing': 'Showing',
+  'carousel.outOf': 'of',
+  'carousel.sectorsWord': 'sectors',
   'sectorModal.revenue': '2024 Revenue',
   'sectorModal.jobs': '2024 Jobs',
   'sectorModal.growth': 'Year-on-Year Growth',
@@ -417,6 +429,8 @@ export const en = {
   'sectorModal.advantages': 'Competitive Advantages',
   'sectorModal.contact': 'Sector contact',
   'sectorModal.official': 'Source: Banco de Guatemala',
+  'sectorModal.horizon': 'Horizon',
+  'sectorModal.download': 'Download Full Sheet',
 
   // Contact modal
 
@@ -444,26 +458,29 @@ export const en = {
 
   // --- Sectors tab submenu ---
   'nav.sectors.strategic': 'Strategic Sectors',
-  'nav.sectors.rutaChip': 'Ruta del Chip',
+  'nav.sectors.rutaChip': 'Chip Route',
 
   // --- Ruta del Chip section (Sectors page) ---
   'rutaChip.sectionTitle': 'Ruta del Chip',
-  'rutaChip.intro.title': 'What is Ruta del Chip?',
+  'rutaChip.intro.title': 'What is the Chip Route?',
   'rutaChip.intro.body':
     'It is an initiative of the Government of Guatemala, coordinated by the Ministry of Economy, within the framework of the National Foreign Direct Investment Attraction Strategy (2024–2027), which seeks to position the country as a competitive destination for the global electronics and semiconductor industry.',
   'rutaChip.moreInfo': 'More information',
-  'rutaChip.registerAlt': 'Register for Ruta del Chip',
+  'rutaChip.registerAlt': 'Register for the Chip Route',
   'rutaChip.becas.onePager': 'Scholarship Ecosystem One Pager',
   'rutaChip.becas.manual': 'Scholarship Ecosystem Manual',
   'rutaChip.applications.title': 'Applications',
+  'rutaChip.apps.wearables': 'Wearables',
+  'rutaChip.apps.agrotech': 'Agrotech',
+  'rutaChip.apps.sensors': 'Sensors',
   'rutaChip.future.title':
     'Guatemala is preparing for a future where technology is the common thread',
   'rutaChip.future.body1':
-    'Ruta del Chip begins a key chapter for the country by driving specialized talent, attracting high-value investment and strengthening competitiveness to join the global electronics and semiconductor industry.',
+    'The Chip Route begins a key chapter for the country by driving specialized talent, attracting high-value investment and strengthening competitiveness to join the global electronics and semiconductor industry.',
   'rutaChip.future.body2':
     'Led by the Ministry of Economy and developed by ProGuatemala, it brings together the public and private sectors, academia and international cooperation to build a national ecosystem aligned with the Foreign Direct Investment Attraction Strategy.',
   'rutaChip.gallery.button': 'View gallery',
-  'rutaChip.gallery.title': 'Ruta del Chip photo gallery',
+  'rutaChip.gallery.title': 'Chip Route photo gallery',
   'rutaChip.docs.downloadable': 'Downloadable Documents',
   'rutaChip.docs.preliminary': 'Preliminary Studies',
   'rutaChip.download': 'Download',

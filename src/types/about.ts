@@ -31,6 +31,12 @@ export interface Person {
   image?: string;
 }
 
+/** Equipo de trabajo de ProGuatemala: un titulo y las personas que lo integran. */
+export interface TeamGroup {
+  title: string;
+  members: Person[];
+}
+
 export interface Pillar {
   icon: LucideIcon;
   title: string;

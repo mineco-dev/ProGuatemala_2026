@@ -33,7 +33,6 @@ const COPY: Localized<ServiceCopy[]> = {
       features: [
         'Asesoría profesional y gratuita',
         'Información estratégica para la toma de decisiones según requerimiento del inversionista',
-        'Elaboración y acompañamiento de agendas de negocios con actores clave del sector público y privado',
         'Servicios especializados de softlanding para facilitar procesos legales y administrativos de establecimiento de empresas extranjeras en el país',
         'Atención uno a uno, a requerimientos específicos de cada empresa y sector',
       ],
@@ -70,7 +69,7 @@ const COPY: Localized<ServiceCopy[]> = {
         'En ProGuatemala acompañamos a las empresas ya establecidas en el país, brindando asesoría personalizada y gratuita para que su operación sea eficiente y sostenible en el tiempo. Conectamos a las compañías con actores clave del sector público y privado, actualizamos información sobre regulaciones y facilitamos procesos de expansión y reinversión en Guatemala.',
       features: [
         'Asesoría y acompañamiento continuo para empresas ya establecidas',
-        'Vinculación con actores estratégicos del sector público y privado, para resolución de problemas',
+        'Vinculación con actores estratégicos del sector público y privado',
         'Actualización en regulaciones y normativas relevantes',
         'Identificación y resolución de retos operativos',
         'Apoyo en procesos administrativos y de expansión',
@@ -87,7 +86,6 @@ const COPY: Localized<ServiceCopy[]> = {
       features: [
         'Professional advisory services, free of charge',
         'Strategic information for decision-making, tailored to what the investor needs',
-        'Preparation and facilitation of business agendas with key public and private sector stakeholders',
         'Specialized softlanding services to ease the legal and administrative steps of establishing foreign companies in the country',
         'One-to-one support for the specific needs of each company and sector',
       ],
@@ -124,7 +122,7 @@ const COPY: Localized<ServiceCopy[]> = {
         'At ProGuatemala we support companies already established in the country, providing free personalized advice so their operations stay efficient and sustainable over time. We connect companies with key public and private sector stakeholders, keep them updated on regulations, and facilitate expansion and reinvestment in Guatemala.',
       features: [
         'Ongoing advice and support for companies already established',
-        'Connections with strategic public and private sector stakeholders to resolve issues',
+        'Connections with strategic public and private sector stakeholders',
         'Updates on relevant regulations and standards',
         'Identification and resolution of operational challenges',
         'Support with administrative and expansion processes',
@@ -166,13 +164,13 @@ interface ServiceBenefit {
 const BENEFIT_COPY: Localized<Array<Pick<ServiceBenefit, 'title' | 'description'>>> = {
   es: [
     { title: 'Gratuito', description: 'Todos nuestros servicios son completamente gratuitos para los inversionistas' },
-    { title: 'Multilingüe', description: 'Atención en español, inglés y otros idiomas según la necesidad' },
+    { title: 'Bilingüe', description: 'Atención en español e inglés según la necesidad' },
     { title: 'Especializado', description: 'Conocimiento profundo de sectores y regulaciones locales' },
     { title: 'Institucional', description: 'Respaldo oficial del Gobierno de Guatemala en todo momento' },
   ],
   en: [
     { title: 'Free of charge', description: 'All of our services are completely free for investors' },
-    { title: 'Multilingual', description: 'Support in Spanish, English and other languages as needed' },
+    { title: 'Bilingual', description: 'Support in Spanish and English as needed' },
     { title: 'Specialized', description: 'In-depth knowledge of local sectors and regulations' },
     { title: 'Institutional', description: 'Official support from the Government of Guatemala at every step' },
   ],

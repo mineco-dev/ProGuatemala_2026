@@ -1,10 +1,11 @@
-import React from 'react';
+import React, { useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   X, DollarSign, Users, TrendingUp,
   Globe, Download, Mail
 } from 'lucide-react';
-import type { Sector } from '@/types/sector';
+import type { Sector, OpportunityPotential } from '@/types/sector';
+import type { TranslationKey } from '@/i18n';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 interface SectorModalProps {
@@ -13,8 +14,40 @@ interface SectorModalProps {
   sector: Sector | null;
 }
 
+// El nivel de potencial se guarda en espanol en los datos; aqui se traduce.
+const POTENTIAL_LABEL: Record<OpportunityPotential, TranslationKey> = {
+  'Potencial Muy Alto': 'sectorDetail.potential.veryHigh',
+  'Potencial Alto': 'sectorDetail.potential.high',
+  'Potencial Medio-Alto': 'sectorDetail.potential.mediumHigh',
+  'Potencial Medio': 'sectorDetail.potential.medium',
+};
+
+// Clave de traduccion para la etiqueta de horizonte de cada sector.
+const TIMEFRAME_LABEL: Record<Sector['timeframe'], TranslationKey> = {
+  short: 'carousel.short',
+  medium: 'carousel.medium',
+  long: 'carousel.long',
+};
+
 export const SectorModal: React.FC<SectorModalProps> = ({ isOpen, onClose, sector }) => {
   const { t } = useLanguage();
+
+  // Mientras la ficha este abierta se congela el scroll de la pagina para que
+  // la rueda solo mueva el contenido del modal y no el fondo. Ademas se escucha
+  // la tecla Esc para cerrar la ficha.
+  useEffect(() => {
+    if (!isOpen) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') onClose();
+    };
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [isOpen, onClose]);
 
   if (!sector) return null;
 
@@ -86,17 +119,14 @@ export const SectorModal: React.FC<SectorModalProps> = ({ isOpen, onClose, secto
                     {sector.name}
                   </h3>
                   <p className="text-xs text-white/60 font-semibold capitalize">
-                    Horizonte: {
-                      sector.timeframe === 'short' ? 'Corto Plazo' :
-                      sector.timeframe === 'medium' ? 'Mediano Plazo' : 'Largo Plazo'
-                    }
+                    {t('sectorModal.horizon')}: {t(TIMEFRAME_LABEL[sector.timeframe])}
                   </p>
                 </div>
               </div>
               <button
                 onClick={onClose}
                 className="text-white/70 hover:text-white p-2 rounded-lg hover:bg-white/10 transition-colors"
-                aria-label="Cerrar modal"
+                aria-label={t('common.close')}
               >
                 <X className="w-6 h-6" />
               </button>
@@ -124,6 +154,11 @@ export const SectorModal: React.FC<SectorModalProps> = ({ isOpen, onClose, secto
                 })}
               </div>
 
+              {/* Fuente de los indicadores clave */}
+              <p className="-mt-4 text-xs text-gray-500 font-semibold">
+                {sector.sourceLabel ?? t('sectorModal.official')}
+              </p>
+
               {/* Oportunidades de Inversión - Tarjetas azul marino */}
               {sector.opportunities && sector.opportunities.length > 0 && (
                 <div>
@@ -143,7 +178,11 @@ export const SectorModal: React.FC<SectorModalProps> = ({ isOpen, onClose, secto
                                   : 'bg-yellow-500 text-primary-600'
                               }`}
                             >
-                              {opp.rca ? `RCA: ${opp.rca}` : opp.potential}
+                              {opp.rca
+                                ? `RCA: ${opp.rca}`
+                                : opp.potential
+                                ? t(POTENTIAL_LABEL[opp.potential])
+                                : null}
                             </span>
                           )}
                         </div>
@@ -173,16 +212,19 @@ export const SectorModal: React.FC<SectorModalProps> = ({ isOpen, onClose, secto
                 </div>
               )}
 
-              {/* Contacto del sector */}
+            </div>
+
+            {/* Pie del Modal fijo - contactos siempre visibles al hacer scroll */}
+            <div className="px-6 py-4 border-t border-gray-200 bg-gray-50 space-y-4">
               {sector.contacts && sector.contacts.length > 0 && (
                 <div>
-                  <h4 className="text-lg font-bold text-primary-500 mb-4">{t('sectorModal.contact')}</h4>
+                  <h4 className="text-sm font-bold text-primary-500 mb-3">{t('sectorModal.contact')}</h4>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     {sector.contacts.map((contact) => (
                       <a
                         key={contact.email}
                         href={`mailto:${contact.email}`}
-                        className="flex items-center gap-3 bg-gray-50 border border-gray-200 rounded-xl p-4 hover:border-accent-500 transition-colors"
+                        className="flex items-center gap-3 bg-white border border-gray-200 rounded-xl p-3 hover:border-accent-500 transition-colors"
                       >
                         <span className="w-9 h-9 rounded-full bg-accent-500/10 text-accent-600 flex items-center justify-center flex-shrink-0">
                           <Mail className="w-4 h-4" />
@@ -196,22 +238,18 @@ export const SectorModal: React.FC<SectorModalProps> = ({ isOpen, onClose, secto
                   </div>
                 </div>
               )}
-
-            </div>
-
-            {/* Pie del Modal */}
-            <div className="px-6 py-4 border-t border-gray-200 bg-gray-50 flex justify-between items-center">
-              <span className="text-xs text-gray-600 font-semibold">{sector.sourceLabel ?? t('sectorModal.official')}</span>
               {sector.pdfUrl && (
-                <a
-                  href={sector.pdfUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="bg-primary-500 hover:bg-primary-600 text-white font-semibold px-4 py-2 rounded-lg text-sm transition-colors flex items-center"
-                >
-                  <Download className="w-4 h-4 mr-2" />
-                  Descargar Ficha Completa
-                </a>
+                <div className="flex justify-end">
+                  <a
+                    href={sector.pdfUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="bg-primary-500 hover:bg-primary-600 text-white font-semibold px-4 py-2 rounded-lg text-sm transition-colors flex items-center"
+                  >
+                    <Download className="w-4 h-4 mr-2" />
+                    {t('sectorModal.download')}
+                  </a>
+                </div>
               )}
             </div>
 

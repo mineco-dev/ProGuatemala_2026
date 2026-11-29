@@ -1,6 +1,19 @@
 import { Factory, Globe, Receipt, Rocket, Scale, Users } from 'lucide-react';
 import type { AdvantageHotspot, HomeAdvantage } from '@/types/home';
 
+// PDF "Conoce mas" de cada ventaja, en espanol e ingles. Viven en el repo bajo
+// `src/assets/files/Porque Guatemala/` y Vite los resuelve a una URL final.
+import operationsEs from '@/assets/files/Porque Guatemala/es/COMO INICIAR.pdf';
+import operationsEn from '@/assets/files/Porque Guatemala/en/HOW TO BEGIN.pdf';
+import legalEs from '@/assets/files/Porque Guatemala/es/MARCO LEGAL.pdf';
+import legalEn from '@/assets/files/Porque Guatemala/en/LEGAL FRAMEWORK.pdf';
+import laborEs from '@/assets/files/Porque Guatemala/es/ASPECTOS LABORALES.pdf';
+import laborEn from '@/assets/files/Porque Guatemala/en/LABOR AND SOCIAL.pdf';
+import tradeEs from '@/assets/files/Porque Guatemala/es/ACUERDOS COMERCIALES.pdf';
+import tradeEn from '@/assets/files/Porque Guatemala/en/TRADE AND INVESTMENT.pdf';
+import taxEs from '@/assets/files/Porque Guatemala/es/OBLICACIONES TRIBUTARIAS.pdf';
+import taxEn from '@/assets/files/Porque Guatemala/en/TAX OBLIGATIONS.pdf';
+
 export const guatemalaAdvantages: HomeAdvantage[] = [
   {
     id: 'guia-iniciar-operaciones',
@@ -12,7 +25,7 @@ export const guatemalaAdvantages: HomeAdvantage[] = [
       'home.advantages.operations.detail2',
       'home.advantages.operations.detail3',
     ],
-    docUrl: '#',
+    docUrl: { es: operationsEs, en: operationsEn },
   },
   {
     id: 'guia-marco-legal',
@@ -24,7 +37,7 @@ export const guatemalaAdvantages: HomeAdvantage[] = [
       'home.advantages.legal.detail2',
       'home.advantages.legal.detail3',
     ],
-    docUrl: '#',
+    docUrl: { es: legalEs, en: legalEn },
   },
   {
     id: 'guia-regimenes-especiales',
@@ -36,7 +49,8 @@ export const guatemalaAdvantages: HomeAdvantage[] = [
       'home.advantages.regimes.detail2',
       'home.advantages.regimes.detail3',
     ],
-    docUrl: '#',
+    // Sin PDF publicado aun para "Regimenes especiales": el boton se oculta.
+    docUrl: {},
   },
   {
     id: 'guia-aspectos-laborales',
@@ -48,7 +62,7 @@ export const guatemalaAdvantages: HomeAdvantage[] = [
       'home.advantages.labor.detail2',
       'home.advantages.labor.detail3',
     ],
-    docUrl: '#',
+    docUrl: { es: laborEs, en: laborEn },
   },
   {
     id: 'guia-acuerdos-comerciales',
@@ -60,7 +74,7 @@ export const guatemalaAdvantages: HomeAdvantage[] = [
       'home.advantages.trade.detail2',
       'home.advantages.trade.detail3',
     ],
-    docUrl: '#',
+    docUrl: { es: tradeEs, en: tradeEn },
   },
   {
     id: 'guia-obligaciones-tributarias',
@@ -72,7 +86,7 @@ export const guatemalaAdvantages: HomeAdvantage[] = [
       'home.advantages.tax.detail2',
       'home.advantages.tax.detail3',
     ],
-    docUrl: '#',
+    docUrl: { es: taxEs, en: taxEn },
   },
 ];
 

@@ -53,12 +53,12 @@ const COPY: Localized<Array<Pick<Advantage, 'title' | 'description'>>> = {
     {
       title: 'Strategic location',
       description:
-        'At the logistics heart of the Americas, with direct access to the Pacific and Atlantic coasts (250 miles from coast to coast), 2 international airports, 9 local airfields and the largest maritime cargo operation in Central America (37.8%). A gateway to Mexico and with a Free Trade Agreement in force with the United States.',
+        'At the logistics heart of the Americas, with direct access to the Pacific and Atlantic coasts (250 miles from coast to coast), 2 international airports, 9 local airfields and the largest maritime cargo operation in Central America (37.8%). Gateway to Mexico, with an active Free Trade Agreement with the United States.',
     },
     {
       title: 'Special Regimes and Tax Incentives',
       description:
-        'Competitive tax framework: income tax under the simplified optional regime, with rates of 5% and 7% depending on income level, or 25% on net profits, and a 12% VAT. Complemented by special investment-promotion regimes such as Free Trade Zones, the Public Special Economic Development Zones (ZDEEP) and the Maquila Law (Decree 29-89).',
+        'Competitive tax framework: income tax under the simplified optional regime, with rates of 5% and 7% depending on income level, or 25% on net profits, and a 12% VAT. Supported by special investment-promotion regimes such as Free Trade Zones, the Public Special Economic Development Zones (ZDEEP) and the Maquila Law (Decree 29-89).',
     },
     {
       title: 'Reliable renewable energy at competitive costs',

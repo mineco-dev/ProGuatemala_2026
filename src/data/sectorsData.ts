@@ -55,8 +55,8 @@ const FACTS: SectorFacts[] = [
     image: alimentosProcesadosImg,
     investment: 'US$1,721.4M',
     employment: '196.6K',
-    growth: '5.5%',
-    exports: 'US$3,272.0M',
+    growth: '5.1%',
+    exports: 'US$3,198M',
     timeframe: 'short',
     priority: 1,
     potentials: ['Potencial Muy Alto', 'Potencial Alto', 'Potencial Alto', 'Potencial Alto'],
@@ -68,12 +68,12 @@ const FACTS: SectorFacts[] = [
     image: bebidasNoAlcoholicas,
     investment: 'US$124.4M',
     employment: '7.0K',
-    growth: '5%',
+    growth: '4.8%',
     exports: 'US$273.3M',
     timeframe: 'short',
     priority: 2,
     potentials: ['Potencial Muy Alto', 'Potencial Alto', 'Potencial Alto', 'Potencial Alto'],
-    rcas: ['31.45', '22.67', '12.38', '8.32'],
+    rcas: ['31.44', '22.67', '12.38', '8.32'],
   },
   {
     id: 'vestuario-textil',
@@ -81,8 +81,8 @@ const FACTS: SectorFacts[] = [
     image: vestuarioImg,
     investment: 'US$742.3M',
     employment: '125.3K',
-    growth: '3.15%',
-    exports: 'US$2,110.0M',
+    growth: '2.7%',
+    exports: 'US$2,109M',
     timeframe: 'short',
     priority: 3,
     potentials: ['Potencial Muy Alto', 'Potencial Alto', 'Potencial Alto', 'Potencial Alto'],
@@ -95,7 +95,7 @@ const FACTS: SectorFacts[] = [
     investment: 'US$226.3M',
     employment: '18.3K',
     growth: '5.4%',
-    exports: 'US$747.9M',
+    exports: 'US$747.6M',
     timeframe: 'short',
     priority: 4,
     potentials: ['Potencial Muy Alto', 'Potencial Alto', 'Potencial Alto', 'Potencial Medio'],
@@ -105,14 +105,14 @@ const FACTS: SectorFacts[] = [
     id: 'farmaceuticos',
     icon: Heart,
     image: farmaceuticosImg,
-    investment: 'US$158.96M',
+    investment: 'US$159M',
     employment: '7.96K',
-    growth: '3.2%',
-    exports: 'US$436.1M',
+    growth: '3.4%',
+    exports: 'US$436M',
     timeframe: 'short',
     priority: 5,
     potentials: ['Potencial Muy Alto', 'Potencial Alto', 'Potencial Alto', 'Potencial Alto'],
-    rcas: ['8.34', '2.8', '2.71', '2.34'],
+    rcas: ['8.34', '2.8', '1.56', '2.34'],
   },
   {
     id: 'tics-software',
@@ -120,8 +120,8 @@ const FACTS: SectorFacts[] = [
     image: ticsSoftware,
     investment: 'US$502.4M',
     employment: '29.3K',
-    growth: '4.3%',
-    exports: 'US$544.9M',
+    growth: '-1.5%',
+    exports: 'US$515M',
     timeframe: 'short',
     priority: 6,
     potentials: ['Potencial Muy Alto', 'Potencial Muy Alto', 'Potencial Alto', 'Potencial Alto'],
@@ -132,8 +132,8 @@ const FACTS: SectorFacts[] = [
     image: serviciosEmpresarialesImg,
     investment: 'US$777.8M',
     employment: '64.0K',
-    growth: '16.0%',
-    exports: 'US$869.2M',
+    growth: '16.3%',
+    exports: 'US$901M',
     timeframe: 'short',
     priority: 7,
     potentials: ['Potencial Muy Alto', 'Potencial Muy Alto', 'Potencial Alto', 'Potencial Alto'],
@@ -167,8 +167,8 @@ const FACTS: SectorFacts[] = [
     image: electricoElectronico,
     investment: 'US$178.5M',
     employment: '15.3K',
-    growth: '1.2%',
-    exports: 'US$60.3M',
+    growth: '3.5%',
+    exports: 'US$61M',
     timeframe: 'medium',
     priority: 10,
     potentials: ['Potencial Muy Alto', 'Potencial Alto', 'Potencial Alto', 'Potencial Alto'],
@@ -191,12 +191,12 @@ const FACTS: SectorFacts[] = [
     image: metalmecanicaImg,
     investment: 'US$175.5M',
     employment: '17.8K',
-    growth: '3.8%',
-    exports: 'US$160.7M',
+    growth: '4.5%',
+    exports: 'US$160.3M',
     timeframe: 'medium',
     priority: 12,
-    potentials: ['Potencial Muy Alto', 'Potencial Alto', 'Potencial Alto'],
-    rcas: ['1.96', '0.81', '0.68'],
+    potentials: ['Potencial Muy Alto', 'Potencial Alto', 'Potencial Alto', 'Potencial Alto'],
+    rcas: ['1.96', '0.81', '0.68', '1.27'],
   },
   {
     id: 'turismo',
@@ -204,7 +204,7 @@ const FACTS: SectorFacts[] = [
     image: turismoImg,
     investment: 'US$971.9M',
     employment: '162.5K',
-    growth: '3.8%',
+    growth: '8.7%',
     exports: 'US$1,809.8M',
     timeframe: 'medium',
     priority: 13,
@@ -280,24 +280,25 @@ const COPY: Localized<SectorCopy[]> = {
       description:
         'Procesamiento y transformación de productos alimenticios para mercados locales e internacionales',
       highlights: ['Alimentos procesados', 'Conservación de alimentos', 'Productos alimenticios', 'Molinería'],
-      growthLabel: 'CAGR Exportaciones 2014–2025',
+      growthLabel: 'CAGR Exportaciones 2015–2025',
+      exportsLabel: 'Exportaciones 2025',
       opportunities: [
         {
-          title: '200559 · Frijoles preparados o en conserva',
+          title: '200559 · Hortalizas preparadas o conservadas',
           description:
-            'Judías (porotos, alubias, frijoles, fréjoles) «Vigna spp.», «Phaseolus spp.», preparadas o conservadas sin vinagre ni ácido acético, sin congelar (exc. desvainadas).',
+            'Hortalizas preparadas o conservadas sin vinagre ni ácido acético, sin congelar.',
         },
         {
-          title: '170199 · Azúcar de caña o remolacha y sacarosa',
+          title: '170199 · Azúcar refinada',
           description:
             'Azúcar de caña o remolacha y sacarosa químicamente pura, sólidos (exc. los con adición de aromatizante o colorante, así como el azúcar en bruto).',
         },
         {
-          title: '210410 · Preparaciones para sopas, potajes o caldos',
+          title: '210410 · Sopas, caldos y sus preparaciones',
           description: 'Preparaciones para sopas, potajes o caldos.',
         },
         {
-          title: '170114 · Azúcar de caña en estado sólido',
+          title: '170114 · Azúcar de caña sin refinar',
           description:
             'Azúcar de caña, en estado sólido (excepto los de la caña de azúcar 1701 13), sin adición de aromatizante ni colorante.',
         },
@@ -311,11 +312,12 @@ const COPY: Localized<SectorCopy[]> = {
       ],
     },
     {
-      name: 'Bebidas no alcohólicas',
+      name: 'Bebidas No Alcohólicas',
       description:
         'Producción de bebidas naturales, jugos y bebidas funcionales',
       highlights: ['Bebidas no alcohólicas', 'Aguas embotelladas', 'Aguas minerales', 'Elaboración de bebidas'],
-      growthLabel: 'CAGR Exportaciones 2014–2025',
+      growthLabel: 'CAGR Exportaciones 2015–2025',
+      exportsLabel: 'Exportaciones 2025',
       opportunities: [
         {
           title: '200971 · Jugo de manzana',
@@ -347,11 +349,12 @@ const COPY: Localized<SectorCopy[]> = {
       ],
     },
     {
-      name: 'Vestuario y textil',
+      name: 'Vestuario y Textil',
       description:
         'Industria textil y de confección con estándares internacionales',
       highlights: ['Hilatura', 'Tejedura', 'Productos textiles', 'Prendas de vestir'],
-      growthLabel: 'CAGR Ingresos 2015–2024',
+      growthLabel: 'CAGR Exportaciones 2015–2025',
+      exportsLabel: 'Exportaciones 2025',
       opportunities: [
         {
           title: '540771 · Tejidos de filamentos sintéticos, crudos o blanqueados',
@@ -369,7 +372,7 @@ const COPY: Localized<SectorCopy[]> = {
             'Tejidos de punto, de anchura > 30 cm, de algodón, teñidos (exc. tejidos de punto por urdimbre; tejidos con un contenido de hilados de elastómeros o hilos de caucho >= 5% en peso; terciopelo, felpa y tejidos con bucles, de punto; etiquetas, escudos y artículos similares; y tejidos de punto impregnados, recubiertos, revestidos o estratificados).',
         },
         {
-          title: '610520 · Camisas y blusas de punto de fibras sintéticas o artificiales',
+          title: '610620 · Blusas de punto para mujer, de fibras sintéticas',
           description:
             'Camisas, blusas y blusas camiseras, de punto, de fibras sintéticas o artificiales, para mujeres o niñas (exc. «T-shirts» y camisetas).',
         },
@@ -388,6 +391,7 @@ const COPY: Localized<SectorCopy[]> = {
         'Productos químicos industriales y especializados',
       highlights: ['Abonos', 'Plaguicidas', 'Jabones y detergentes', 'Otros químicos'],
       growthLabel: 'CAGR Exportaciones 2015–2025',
+      exportsLabel: 'Exportaciones 2025',
       opportunities: [
         {
           title: '282890 · Hipocloritos, cloritos e hipobromitos',
@@ -398,7 +402,7 @@ const COPY: Localized<SectorCopy[]> = {
           description: 'Fósforos «cerillas» (exc. artículos de pirotecnia de la partida 3604).',
         },
         {
-          title: '284019 · Tetraborato de disodio (bórax refinado)',
+          title: '284019 · Boratos',
           description: 'Tetraborato de disodio «bórax refinado» (exc. anhidro).',
         },
         {
@@ -419,8 +423,9 @@ const COPY: Localized<SectorCopy[]> = {
       description:
         'Producción farmacéutica y medicamentos genéricos',
       highlights: ['Productos farmacéuticos', 'Sustancias Medicinales', 'Productos botánicos', 'Fabricación farmacéutica'],
-      revenueLabel: 'Ingresos 2025',
-      growthLabel: 'CAGR Exportaciones 2021–2025',
+      revenueLabel: 'Ingresos 2024',
+      growthLabel: 'CAGR Exportaciones 2015–2025',
+      exportsLabel: 'Exportaciones 2025',
       opportunities: [
         {
           title: '300450 · Medicamentos con vitaminas o provitaminas',
@@ -433,9 +438,9 @@ const COPY: Localized<SectorCopy[]> = {
             'Preparaciones opacificantes para exámenes radiológicos; reactivos de diagnóstico concebidos para usar en el paciente.',
         },
         {
-          title: '300410 · Medicamentos con penicilinas o estreptomicinas',
+          title: '300432 · Medicamentos con corticosteroides',
           description:
-            'Medicamentos que contengan penicilinas o derivados con la estructura del ácido penicilánico, o estreptomicinas o sus derivados, dosificados o en formas o envases para la venta al por menor. Incluye los de administración transdérmica.',
+            'Medicamentos que contengan hormonas corticosteroides, sus derivados o análogos estructurales, dosificados o acondicionados para la venta al por menor. Incluye los de administración transdérmica.',
         },
         {
           title: '300420 · Medicamentos con antibióticos',
@@ -456,7 +461,7 @@ const COPY: Localized<SectorCopy[]> = {
       description:
         'Desarrollo de software y servicios de tecnología de la información',
       highlights: ['Programación informática', 'TICs', 'Servicios de información', 'Software'],
-      growthLabel: 'CAGR Ingresos 2014–2025',
+      growthLabel: 'CAGR Ingresos 2015–2025',
       opportunities: [
         {
           title: 'Desarrollo de software empresarial',
@@ -488,11 +493,11 @@ const COPY: Localized<SectorCopy[]> = {
       ],
     },
     {
-      name: 'Servicios empresariales, contact centers y BPOs',
+      name: 'Servicios Empresariales, Contact Centers y BPOs',
       description:
         'Servicios de outsourcing, call centers y procesos de negocio',
       highlights: ['Centros de llamadas', 'Servicios administrativos', 'BPO', 'Contact centers'],
-      growthLabel: 'CAGR Exportaciones 2020–2025',
+      growthLabel: 'CAGR Exportaciones 2015–2025',
       opportunities: [
         {
           title: 'Centros de servicios compartidos',
@@ -542,11 +547,11 @@ const COPY: Localized<SectorCopy[]> = {
       advantages: [],
     },
     {
-      name: 'Eléctrico-Electrónico (autopartes)',
+      name: 'Eléctrico-Electrónico (Autopartes)',
       description:
         'Manufactura de componentes eléctricos y electrónicos para la industria automotriz',
       highlights: ['Equipo industrial', 'Reparación de maquinaria', 'Equipo industrial', 'Eléctrico - electrónico'],
-      growthLabel: 'CAGR Ingresos 2013–2024',
+      growthLabel: 'CAGR Ingresos 2014–2024',
       opportunities: [
         {
           title: '854430 · Juegos de cables para medios de transporte',
@@ -588,14 +593,15 @@ const COPY: Localized<SectorCopy[]> = {
       description:
         'Fabricación de productos metálicos y maquinaria',
       highlights: ['Metales comunes', 'Metalmecánica', 'Productos metálicos', 'Fabricación de metal'],
-      growthLabel: 'CAGR Ingresos 2014–2024',
+      growthLabel: 'CAGR Exportaciones 2015–2025',
+      exportsLabel: 'Exportaciones 2025',
       opportunities: [
         {
           title: '730820 · Torres y castilletes, de hierro o acero',
           description: 'Torres y castilletes, de fundición, hierro o acero.',
         },
         {
-          title: '730890 · Construcciones y partes de construcciones, de hierro o acero',
+          title: '730890 · Otras construcciones y partes de construcciones, de hierro o acero',
           description:
             'Construcciones y partes de construcciones, de fundición, hierro o acero (exc. puentes y partes de puentes; torres y castilletes; puertas, ventanas y sus marcos, contramarcos y umbrales; material de andamiaje, encofrado, apeo o apuntalamiento).',
         },
@@ -603,6 +609,11 @@ const COPY: Localized<SectorCopy[]> = {
           title: '730840 · Material de andamiaje, encofrado, apeo o apuntalamiento',
           description:
             'Material de andamiaje, encofrado, apeo o apuntalamiento (exc. tablestacas compuestas y paneles de encofrado para hormigón vertido in situ que tengan las características de moldes).',
+        },
+        {
+          title: '730810 · Puentes y estructuras para puentes',
+          description:
+            'Construcciones de fundición, hierro o acero, destinadas a la construcción de puentes y sus partes, incluidos los elementos estructurales preparados para su montaje e instalación.',
         },
       ],
       advantages: [
@@ -658,7 +669,7 @@ const COPY: Localized<SectorCopy[]> = {
       advantages: [],
     },
     {
-      name: 'Dispositivos y equipo médico',
+      name: 'Dispositivos y Equipo Médico',
       description:
         'Fabricación de dispositivos y equipos médicos especializados',
       highlights: ['Dispositivos médicos', 'Equipos de diagnóstico', 'Instrumental quirúrgico', 'Prótesis'],
@@ -666,7 +677,7 @@ const COPY: Localized<SectorCopy[]> = {
       advantages: [],
     },
     {
-      name: 'Componentes y equipo electrónico',
+      name: 'Componentes y Equipo Electrónico',
       description:
         'Manufactura de componentes electrónicos avanzados',
       highlights: ['Semiconductores', 'Circuitos integrados', 'Ensamble electrónico', 'Componentes electrónicos'],
@@ -701,7 +712,7 @@ const COPY: Localized<SectorCopy[]> = {
       ],
     },
     {
-      name: 'Tecnologías de la información para manufactura avanzada',
+      name: 'Tecnologías de la Información para Manufactura Avanzada',
       description:
         'Soluciones tecnológicas para la industria 4.0 y manufactura inteligente',
       highlights: ['IoT industrial', 'Automatización', 'IA para manufactura', 'Robótica'],
@@ -715,15 +726,16 @@ const COPY: Localized<SectorCopy[]> = {
       description:
         'Processing and transformation of food products for local and international markets',
       highlights: ['Processed foods', 'Food preservation', 'Food products', 'Milling'],
-      growthLabel: 'Exports CAGR 2014–2025',
+      growthLabel: 'Exports CAGR 2015–2025',
+      exportsLabel: 'Exports 2025',
       opportunities: [
         {
-          title: '200559 · Beans, prepared or preserved',
+          title: '200559 · Prepared or preserved vegetables',
           description:
-            'Beans (Vigna spp., Phaseolus spp.) prepared or preserved otherwise than by vinegar or acetic acid, not frozen (excl. shelled).',
+            'Vegetables prepared or preserved otherwise than by vinegar or acetic acid, not frozen.',
         },
         {
-          title: '170199 · Cane or beet sugar and chemically pure sucrose',
+          title: '170199 · Refined sugar',
           description:
             'Cane or beet sugar and chemically pure sucrose, in solid form (excl. those containing added flavouring or colouring matter, and raw sugar).',
         },
@@ -732,7 +744,7 @@ const COPY: Localized<SectorCopy[]> = {
           description: 'Preparations for soups, broths or stocks.',
         },
         {
-          title: '170114 · Cane sugar in solid form',
+          title: '170114 · Raw cane sugar',
           description:
             'Cane sugar in solid form (other than cane sugar of 1701 13), not containing added flavouring or colouring matter.',
         },
@@ -746,11 +758,12 @@ const COPY: Localized<SectorCopy[]> = {
       ],
     },
     {
-      name: 'Non-alcoholic beverages',
+      name: 'Non-Alcoholic Beverages',
       description:
         'Production of natural beverages, juices and functional drinks',
       highlights: ['Non-alcoholic beverages', 'Bottled water', 'Mineral water', 'Beverage production'],
-      growthLabel: 'Exports CAGR 2014–2025',
+      growthLabel: 'Exports CAGR 2015–2025',
+      exportsLabel: 'Exports 2025',
       opportunities: [
         {
           title: '200971 · Apple juice',
@@ -782,11 +795,12 @@ const COPY: Localized<SectorCopy[]> = {
       ],
     },
     {
-      name: 'Apparel and textiles',
+      name: 'Apparel and Textiles',
       description:
         'Textile and garment industry meeting international standards',
       highlights: ['Spinning', 'Weaving', 'Textile products', 'Garments'],
-      growthLabel: 'Income CAGR 2015–2024',
+      growthLabel: 'Exports CAGR 2015–2025',
+      exportsLabel: 'Exports 2025',
       opportunities: [
         {
           title: '540771 · Synthetic filament woven fabrics, unbleached or bleached',
@@ -804,7 +818,7 @@ const COPY: Localized<SectorCopy[]> = {
             'Knitted or crocheted fabrics, of a width > 30 cm, of cotton, dyed (excl. warp knit fabrics; fabrics containing >= 5% by weight of elastomeric yarn or rubber thread; pile fabrics, incl. "long pile", and terry fabrics; labels, badges and similar articles; and knitted or crocheted fabrics, impregnated, coated, covered or laminated).',
         },
         {
-          title: '610520 · Knitted shirts and blouses of man-made fibres',
+          title: '610620 · Women’s knitted blouses of synthetic fibres',
           description:
             "Women's or girls' knitted or crocheted blouses, shirts and shirt-blouses of man-made fibres (excl. T-shirts and vests).",
         },
@@ -823,6 +837,7 @@ const COPY: Localized<SectorCopy[]> = {
         'Industrial and specialized chemical products',
       highlights: ['Fertilizers', 'Pesticides', 'Soaps and detergents', 'Other chemicals'],
       growthLabel: 'Exports CAGR 2015–2025',
+      exportsLabel: 'Exports 2025',
       opportunities: [
         {
           title: '282890 · Hypochlorites, chlorites and hypobromites',
@@ -833,7 +848,7 @@ const COPY: Localized<SectorCopy[]> = {
           description: 'Matches (excl. pyrotechnic articles of heading 3604).',
         },
         {
-          title: '284019 · Disodium tetraborate (refined borax)',
+          title: '284019 · Borates',
           description: 'Disodium tetraborate "refined borax" (excl. anhydrous).',
         },
         {
@@ -854,8 +869,9 @@ const COPY: Localized<SectorCopy[]> = {
       description:
         'Pharmaceutical production and generic medicines',
       highlights: ['Pharmaceutical products', 'Medicinal substances', 'Botanical products', 'Pharmaceutical manufacturing'],
-      revenueLabel: '2025 Revenue',
-      growthLabel: 'Exports CAGR 2021–2025',
+      revenueLabel: '2024 Revenue',
+      growthLabel: 'Exports CAGR 2015–2025',
+      exportsLabel: 'Exports 2025',
       opportunities: [
         {
           title: '300450 · Medicaments containing vitamins or provitamins',
@@ -868,9 +884,9 @@ const COPY: Localized<SectorCopy[]> = {
             'Opacifying preparations for X-ray examinations; diagnostic reagents designed to be administered to the patient.',
         },
         {
-          title: '300410 · Medicaments containing penicillins or streptomycins',
+          title: '300432 · Medicaments containing corticosteroids',
           description:
-            'Medicaments containing penicillins or derivatives with a penicillanic acid structure, or streptomycins or their derivatives, put up in measured doses or in forms or packings for retail sale. Includes those for transdermal administration.',
+            'Medicaments containing corticosteroid hormones, their derivatives or structural analogues, put up in measured doses or packed for retail sale. Includes those for transdermal administration.',
         },
         {
           title: '300420 · Medicaments containing antibiotics',
@@ -891,7 +907,7 @@ const COPY: Localized<SectorCopy[]> = {
       description:
         'Software development and information technology services',
       highlights: ['Computer programming', 'ICT', 'Information services', 'Software'],
-      growthLabel: 'Income CAGR 2014–2025',
+      growthLabel: 'Income CAGR 2015–2025',
       opportunities: [
         {
           title: 'Enterprise software development',
@@ -923,11 +939,11 @@ const COPY: Localized<SectorCopy[]> = {
       ],
     },
     {
-      name: 'Business services, contact centers and BPOs',
+      name: 'Business Services, Contact Centers and BPOs',
       description:
         'Outsourcing, call center and business process services',
       highlights: ['Call centers', 'Administrative services', 'BPO', 'Contact centers'],
-      growthLabel: 'Exports CAGR 2020–2025',
+      growthLabel: 'Exports CAGR 2015–2025',
       opportunities: [
         {
           title: 'Shared services centers',
@@ -977,11 +993,11 @@ const COPY: Localized<SectorCopy[]> = {
       advantages: [],
     },
     {
-      name: 'Electrical-Electronic (auto parts)',
+      name: 'Electrical-Electronic (Auto Parts)',
       description:
         'Manufacturing of electrical and electronic components for the automotive industry',
       highlights: ['Industrial equipment', 'Machinery repair', 'Industrial equipment', 'Electrical - electronic'],
-      growthLabel: 'Income CAGR 2013–2024',
+      growthLabel: 'Income CAGR 2014–2024',
       opportunities: [
         {
           title: '854430 · Wiring sets for means of transport',
@@ -1023,14 +1039,15 @@ const COPY: Localized<SectorCopy[]> = {
       description:
         'Manufacturing of metal products and machinery',
       highlights: ['Base metals', 'Metalworking', 'Metal products', 'Metal fabrication'],
-      growthLabel: 'Income CAGR 2014–2024',
+      growthLabel: 'Exports CAGR 2015–2025',
+      exportsLabel: 'Exports 2025',
       opportunities: [
         {
           title: '730820 · Towers and lattice masts, of iron or steel',
           description: 'Towers and lattice masts, of cast iron, iron or steel.',
         },
         {
-          title: '730890 · Structures and parts of structures, of iron or steel',
+          title: '730890 · Other structures and parts of structures, of iron or steel',
           description:
             'Structures and parts of structures, of cast iron, iron or steel (excl. bridges and bridge sections; towers and lattice masts; doors, windows and their frames, thresholds; and scaffolding, shuttering, propping or pit-propping equipment).',
         },
@@ -1038,6 +1055,11 @@ const COPY: Localized<SectorCopy[]> = {
           title: '730840 · Scaffolding, shuttering, propping or pit-propping equipment',
           description:
             'Scaffolding, shuttering, propping or pit-propping equipment (excl. composite sheet piling and formwork panels for poured-in-place concrete having the characteristics of moulds).',
+        },
+        {
+          title: '730810 · Bridges and bridge sections',
+          description:
+            'Structures of cast iron, iron or steel for use in the construction of bridges and their parts, including structural elements prepared for assembly and installation.',
         },
       ],
       advantages: [
@@ -1093,7 +1115,7 @@ const COPY: Localized<SectorCopy[]> = {
       advantages: [],
     },
     {
-      name: 'Medical devices and equipment',
+      name: 'Medical Devices and Equipment',
       description:
         'Manufacturing of specialized medical devices and equipment',
       highlights: ['Medical devices', 'Diagnostic equipment', 'Surgical instruments', 'Prosthetics'],
@@ -1101,7 +1123,7 @@ const COPY: Localized<SectorCopy[]> = {
       advantages: [],
     },
     {
-      name: 'Electronic components and equipment',
+      name: 'Electronic Components and Equipment',
       description:
         'Manufacturing of advanced electronic components',
       highlights: ['Semiconductors', 'Integrated circuits', 'Electronic assembly', 'Electronic components'],
@@ -1136,7 +1158,7 @@ const COPY: Localized<SectorCopy[]> = {
       ],
     },
     {
-      name: 'Information technology for advanced manufacturing',
+      name: 'Information Technology for Advanced Manufacturing',
       description:
         'Technology solutions for Industry 4.0 and smart manufacturing',
       highlights: ['Industrial IoT', 'Automation', 'AI for manufacturing', 'Robotics'],

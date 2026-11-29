@@ -89,6 +89,21 @@ function chipVideosAsResources(language: Language, publishedDate: string): Resou
 }
 
 /**
+ * Temas que ahora viven en la categoria "Regimenes Especiales". Cualquier
+ * recurso que llegue marcado como "legal" (p. ej. filas sembradas en Supabase
+ * como "Ley de Zonas Francas") y que trate uno de estos temas se descarta, para
+ * que Marco Legal no duplique lo que ya aparece en Regimenes Especiales.
+ */
+const SPECIAL_REGIME_KEYWORDS = ['zona franca', 'zdeep', 'maquila'];
+
+/** `true` si un recurso legal en realidad describe un regimen especial. */
+function isSpecialRegimeDuplicate(resource: Resource): boolean {
+  if (resource.category !== 'legal') return false;
+  const haystack = `${resource.title} ${resource.description}`.toLowerCase();
+  return SPECIAL_REGIME_KEYWORDS.some((keyword) => haystack.includes(keyword));
+}
+
+/**
  * Carga el catalogo de recursos (documentos estaticos + tabla `resources` de
  * Supabase) y expone el estado de busqueda y filtrado por categoria.
  */
@@ -118,6 +133,7 @@ export function useResources() {
         {
           institutional: t('resources.institutional.description'),
           legal: t('resources.legal.description'),
+          special_regimes: t('resources.specialRegimes.description'),
         },
         publishedDate,
       ),
@@ -134,7 +150,12 @@ export function useResources() {
 
       if (error) throw error;
 
-      setResources([...staticResources, ...(data ?? [])]);
+      // Se descartan las filas "legal" que duplican un regimen especial ya
+      // listado en su propia categoria.
+      const remoteResources = (data ?? []).filter(
+        (resource) => !isSpecialRegimeDuplicate(resource),
+      );
+      setResources([...staticResources, ...remoteResources]);
     } catch (error) {
       console.error('Error fetching resources:', error);
       setResources(staticResources);

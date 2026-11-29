@@ -89,10 +89,10 @@ const COPY: Localized<ParkCopy[]> = {
       id: 'puerta-istmo',
       title: 'Puerta del Istmo',
       description:
-        'Business hub (Gateway to the Isthmus) with services for manufacturing and distribution.',
+        'Business hub with services for manufacturing and distribution.',
       // TODO: pendiente el texto completo que proporcione el parque.
       overview:
-        'Puerta del Istmo (Gateway to the Isthmus) is a business hub with services for manufacturing and distribution, offering regional connectivity, flexible spaces and 24/7 security.',
+        'Puerta del Istmo is a business hub with services for manufacturing and distribution, offering regional connectivity, flexible spaces and 24/7 security.',
       highlights: ['Regional connectivity', 'Flexible spaces', '24/7 security'],
     },
     {

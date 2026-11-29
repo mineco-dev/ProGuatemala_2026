@@ -146,11 +146,11 @@ export const PRESS_COLLECTIONS: PressCollection[] = [
     id: 'el-equipaje-de-la-ruta-del-chip',
     title: {
       es: 'El Equipaje de la Ruta del Chip',
-      en: 'The Ruta del Chip Travel Log',
+      en: 'The Chip Route Travel Log',
     },
     description: {
       es: 'Bitácora de las misiones internacionales de la Ruta del Chip: aprendizajes de los ecosistemas de semiconductores y tecnología que Guatemala visita para fortalecer su estrategia.',
-      en: 'A log of the Ruta del Chip international missions: lessons from the semiconductor and technology ecosystems Guatemala visits to strengthen its strategy.',
+      en: 'A log of the Chip Route international missions: lessons from the semiconductor and technology ecosystems Guatemala visits to strengthen its strategy.',
     },
     background: equipajeBg,
     sourceUrl: mineco('/el-equipaje-de-la-ruta-del-chip'),

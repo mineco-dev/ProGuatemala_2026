@@ -3,14 +3,17 @@ import React from 'react';
 export interface Opportunity {
   title: string;
   description: string;
-  potential?:
-    | 'Potencial Muy Alto'
-    | 'Potencial Alto'
-    | 'Potencial Medio-Alto'
-    | 'Potencial Medio';
+  potential?: OpportunityPotential;
   /** Ventaja Comparativa Revelada (RCA). Si existe, la ficha la muestra en vez de `potential`. */
   rca?: string;
 }
+
+/** Nivel de potencial de una oportunidad. Se guarda en espanol en los datos. */
+export type OpportunityPotential =
+  | 'Potencial Muy Alto'
+  | 'Potencial Alto'
+  | 'Potencial Medio-Alto'
+  | 'Potencial Medio';
 
 export interface SectorContact {
   name: string;

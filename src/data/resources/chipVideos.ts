@@ -47,26 +47,26 @@ const TEXTS: Localized<VideoText[]> = {
   ],
   en: [
     {
-      name: 'Ruta del Chip: talent, jobs and development',
+      name: 'Chip Route: talent, jobs and development',
       description:
-        'Find out why Ruta del Chip drives jobs, young talent and economic development, and how public and private sectors working together open real opportunities for the country.',
+        'Find out why the Chip Route drives jobs, young talent and economic development, and how public and private sectors working together open real opportunities for the country.',
     },
     {
-      name: 'Telecommunications: the foundation behind Ruta del Chip',
+      name: 'Telecommunications: the foundation behind the Chip Route',
       description:
-        'See how Ruta del Chip brings together telecommunications, operators and industry to build technological foundations, enable research and trade, and prepare the country for a digital economy.',
+        'See how the Chip Route brings together telecommunications, operators and industry to build technological foundations, enable research and trade, and prepare the country for a digital economy.',
     },
     {
       name: 'Applications: Wearables',
-      description: 'Ruta del Chip applied to wearable devices.',
+      description: 'Chip Route applied to wearable devices.',
     },
     {
       name: 'Applications: Agrotech',
-      description: 'Ruta del Chip applied to agroclimatic sensors.',
+      description: 'Chip Route applied to agroclimatic sensors.',
     },
     {
       name: 'Applications: Sensors',
-      description: 'Ruta del Chip applied to sensors.',
+      description: 'Chip Route applied to sensors.',
     },
   ],
 };

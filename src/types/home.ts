@@ -1,5 +1,5 @@
 import type { LucideIcon } from 'lucide-react';
-import type { TranslationKey } from '@/i18n';
+import type { Localized, TranslationKey } from '@/i18n';
 
 /**
  * Cada recuadro de "Por que Guatemala" guarda claves de traduccion, no textos:
@@ -20,10 +20,11 @@ export interface HomeAdvantage {
   titleKey: TranslationKey;
   detailKeys: TranslationKey[];
   /**
-   * Documento descargable al que apunta el boton "Conoce mas". Placeholder
-   * (`#`) hasta que se publiquen los PDF actualizados de cada tema.
+   * PDF descargable al que apunta el boton "Conoce mas", en cada idioma. Es
+   * parcial a proposito: hay temas sin documento publicado todavia y el boton
+   * se oculta cuando falta el PDF del idioma activo.
    */
-  docUrl: string;
+  docUrl: Partial<Localized<string>>;
 }
 
 export interface AdvantageHotspot {

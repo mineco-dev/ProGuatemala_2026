@@ -41,8 +41,8 @@ const NAMES: Localized<string[]> = {
     'Infografía Ruta del Chip (inglés)',
   ],
   en: [
-    'Ruta del Chip Presentation',
-    'Ruta del Chip Infographic',
+    'Chip Route Presentation',
+    'Chip Route Infographic',
     'Semiconductor value chain',
     'Semiconductor design',
     'Semiconductor industry',
@@ -54,7 +54,7 @@ const NAMES: Localized<string[]> = {
     'Business Environment',
     'Infrastructure and Facilities',
     'Public Policy',
-    'Ruta del Chip Infographic (English)',
+    'Chip Route Infographic (English)',
   ],
 };
 

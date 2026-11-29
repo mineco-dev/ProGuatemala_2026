@@ -88,10 +88,10 @@ const SectorsCarousel: React.FC<SectorsCarouselProps> = ({
             >
               <div className="flex items-center justify-center mb-4">
                 <Filter className="w-6 h-6 text-sector-6 mr-2" />
-                <h2 className="text-2xl font-bold text-gray-900">Filtrar por Horizonte Temporal</h2>
+                <h2 className="text-2xl font-bold text-gray-900">{t('carousel.filterTitle')}</h2>
               </div>
               <p className="text-gray-600 font-normal">
-                Selecciona el plazo de implementación para ver los sectores correspondientes
+                {t('carousel.filterSubtitle')}
               </p>
             </motion.div>
             
@@ -212,9 +212,9 @@ const SectorsCarousel: React.FC<SectorsCarouselProps> = ({
 
                     <div className="grid grid-cols-3 gap-2 mb-4">
                       {[
-                        { Stat: DollarSign, value: sector.investment, label: 'Ingreso', bg: '#2BB9DB', fg: '#ffffff' },
-                        { Stat: Users, value: sector.employment, label: 'Empleos', bg: '#3DB08B', fg: '#ffffff' },
-                        { Stat: TrendingUp, value: sector.growth, label: 'Crecimiento', bg: '#D7E3AA', fg: '#11223B' },
+                        { Stat: DollarSign, value: sector.investment, label: t('carousel.stat.income'), bg: '#2BB9DB', fg: '#ffffff' },
+                        { Stat: Users, value: sector.employment, label: t('carousel.stat.jobs'), bg: '#3DB08B', fg: '#ffffff' },
+                        { Stat: TrendingUp, value: sector.growth, label: t('carousel.stat.growth'), bg: '#D7E3AA', fg: '#11223B' },
                       ].map(({ Stat, value, label, bg, fg }) => (
                         <div key={label} className="text-center p-2 rounded-lg" style={{ background: bg }}>
                           <Stat className="w-4 h-4 mx-auto mb-1" style={{ color: fg }} />
@@ -224,26 +224,13 @@ const SectorsCarousel: React.FC<SectorsCarouselProps> = ({
                       ))}
                     </div>
 
-                    <div className="mb-6">
-                      <div className="flex flex-wrap gap-1.5">
-                        {sector.highlights.slice(0, 2).map((highlight, highlightIndex) => (
-                          <span
-                            key={highlightIndex}
-                            className="bg-gray-100 text-gray-600 px-2 py-1 rounded text-xs font-medium"
-                          >
-                            {highlight}
-                          </span>
-                        ))}
-                      </div>
-                    </div>
-                    
                     <div className="grid grid-cols-2 gap-2 mt-auto pt-2">
                       <button
                         onClick={() => handleOpenModal(sector)}
                         className="hover:brightness-125 text-white font-semibold px-4 py-2 rounded-lg transition-all duration-200 flex items-center justify-center text-sm text-center"
                         style={{ background: '#11223B' }}
                       >
-                        Conoce más
+                        {t('common.learn-more')}
                         <ArrowRight className="w-4 h-4 ml-1" />
                       </button>
 
@@ -256,7 +243,7 @@ const SectorsCarousel: React.FC<SectorsCarouselProps> = ({
                           style={{ borderColor: '#11223B' }}
                         >
                           <Download className="w-4 h-4 mr-1" />
-                          Ficha
+                          {t('carousel.sheet')}
                         </a>
                       ) : (
                         <button
@@ -264,7 +251,7 @@ const SectorsCarousel: React.FC<SectorsCarouselProps> = ({
                           className="border border-gray-300 text-gray-400 bg-gray-100 font-semibold px-4 py-2 rounded-lg flex items-center justify-center text-sm text-center cursor-not-allowed"
                         >
                           <Download className="w-4 h-4 mr-1" />
-                          Ficha
+                          {t('carousel.sheet')}
                         </button>
                       )}
                     </div>
@@ -278,7 +265,7 @@ const SectorsCarousel: React.FC<SectorsCarouselProps> = ({
           {filteredSectors.length > sectorsPerSlide && (
             <div className="text-center mt-12">
               <div className="text-gray-600 mb-4 font-normal">
-                Mostrando {getCurrentSectors().length} de {filteredSectors.length} sectores
+                {t('carousel.showing')} {getCurrentSectors().length} {t('carousel.outOf')} {filteredSectors.length} {t('carousel.sectorsWord')}
               </div>
             </div>
           )}

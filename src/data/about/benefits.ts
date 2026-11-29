@@ -17,7 +17,7 @@ const COPY: Localized<Array<Pick<Benefit, 'title' | 'description'>>> = {
       description: 'Todos nuestros servicios son completamente gratuitos para los inversionistas',
     },
     {
-      title: 'Multilingüe',
+      title: 'Bilingüe',
       description: 'Atención en español e inglés según la necesidad',
     },
     {
@@ -35,7 +35,7 @@ const COPY: Localized<Array<Pick<Benefit, 'title' | 'description'>>> = {
       description: 'All of our services are completely free for investors',
     },
     {
-      title: 'Multilingual',
+      title: 'Bilingual',
       description: 'Support in Spanish and English as needed',
     },
     {
@@ -44,7 +44,7 @@ const COPY: Localized<Array<Pick<Benefit, 'title' | 'description'>>> = {
     },
     {
       title: 'Institutional',
-      description: 'Official backing from the Government of Guatemala at every step',
+      description: 'Official support from the Government of Guatemala at every step',
     },
   ],
 };
