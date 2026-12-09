@@ -68,21 +68,24 @@ export const onePagers = {
     en: `${EN}/ONE-PAGER-part-time-.pdf`,
   }),
 
+  // Los tres regimenes especiales se renovaron con los one pagers 2026, que se
+  // publican juntos en la subcarpeta `regimenes/` del portal en vez de la raiz
+  // del idioma como los anteriores.
   freeZones: toUrls({
-    es: `${ES}/ONE-PAGER-ZONAS-FRANCAS.pdf`,
-    en: `${EN}/ONE-PAGER-ZONAS-FRANCAS-ingles.pdf`,
+    es: `${ES}/regimenes/ONE PAGER ZONAS FRANCAS 1.pdf`,
+    en: `${EN}/regimenes/ONE PAGER FREE TRADE ZONES 1.pdf`,
   }),
 
   /** Zonas de Desarrollo Economico Especial Publica (Decreto 30-2008). */
   zdeep: toUrls({
-    es: `${ES}/ONE-PAGER-ZDEEP-2026.pdf`,
-    en: `${EN}/ONE-PAGER-ingles-ZDEEP-2026.pdf`,
+    es: `${ES}/regimenes/ONE PAGER ZDEEP 4.pdf`,
+    en: `${EN}/regimenes/ONE PAGER ZDEEP 5.pdf`,
   }),
 
   /** Ley de Maquila y reformas (Decreto 29-89). */
   maquilaLaw: toUrls({
-    es: `${ES}/ONE-PAGER-29-89-LEY-MAQUILA-Y-REFORMAS-OTRAS-INDUSTRIAS-3-1.pdf`,
-    en: `${EN}/ONE-PAGER-29-89-LEY-MAQUILA-Y-REFORMAS-OTRAS-INDUSTRIAS-3-2.pdf`,
+    es: `${ES}/regimenes/ONE PAGER LEY FOMENTO ACTIVIDAD EXPORTADORA 1.pdf`,
+    en: `${EN}/regimenes/ONE PAGER LAW FOR THE PROMOTION AND DEVELOPMENT OF EXPORT 1.pdf`,
   }),
 } satisfies Record<string, LocalizedDocument>;
 
