@@ -1,4 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { useLanguage } from '@/contexts/LanguageContext';
 
 export interface TableauEmbedProps {
   /** Identificador de la vista en Tableau, ej: "Tablero_IED_ProGuatemala/Historia1" */
@@ -71,6 +72,7 @@ export const TableauEmbed: React.FC<TableauEmbedProps> = ({
   params = {},
   title,
 }) => {
+  const { t } = useLanguage();
   const containerRef = useRef<HTMLDivElement>(null);
   const [height, setHeight] = useState(minMobileHeight);
   const [isLoading, setIsLoading] = useState(true);
@@ -128,7 +130,7 @@ export const TableauEmbed: React.FC<TableauEmbedProps> = ({
             <div
               className="w-10 h-10 rounded-full border-4 border-gray-200 border-t-[#11223B] animate-spin"
               role="status"
-              aria-label="Cargando tablero"
+              aria-label={t('common.loadingDashboard')}
             />
           </div>
         )}

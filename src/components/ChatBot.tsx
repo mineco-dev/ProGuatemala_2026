@@ -52,6 +52,8 @@ const UI_TEXT = {
     call: 'Llamar',
     email: 'Email',
     contact: 'Contacto',
+    close: 'Cerrar',
+    send: 'Enviar',
   },
   en: {
     assistant: 'Virtual Assistant',
@@ -73,6 +75,8 @@ const UI_TEXT = {
     call: 'Call',
     email: 'Email',
     contact: 'Contact',
+    close: 'Close',
+    send: 'Send',
   },
 } as const;
 
@@ -306,7 +310,7 @@ const ChatBot: React.FC = () => {
               </div>
               <button
                 onClick={() => setIsOpen(false)}
-                aria-label="Cerrar"
+                aria-label={text.close}
                 className="text-white hover:text-gray-200 transition-colors duration-200"
               >
                 <X className="w-5 h-5" />
@@ -408,7 +412,7 @@ const ChatBot: React.FC = () => {
                 <button
                   onClick={() => handleSendMessage()}
                   disabled={!inputText.trim()}
-                  aria-label="Enviar"
+                  aria-label={text.send}
                   className="bg-primary-500 hover:bg-primary-600 disabled:bg-gray-300 text-white p-2 rounded-lg transition-colors duration-200"
                 >
                   <Send className="w-4 h-4" />
