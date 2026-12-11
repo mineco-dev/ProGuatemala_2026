@@ -106,13 +106,13 @@ const FACTS: SectorFacts[] = [
     icon: Heart,
     image: farmaceuticosImg,
     investment: 'US$159M',
-    employment: '7.96K',
+    employment: '8.0K',
     growth: '3.4%',
     exports: 'US$436M',
     timeframe: 'short',
     priority: 5,
     potentials: ['Potencial Muy Alto', 'Potencial Alto', 'Potencial Alto', 'Potencial Alto'],
-    rcas: ['8.34', '2.8', '1.56', '2.34'],
+    rcas: ['8.3', '2.8', '2.3', '1.6'],
   },
   {
     id: 'tics-software',
@@ -167,12 +167,12 @@ const FACTS: SectorFacts[] = [
     image: electricoElectronico,
     investment: 'US$178.5M',
     employment: '15.3K',
-    growth: '3.5%',
+    growth: '13.9%',
     exports: 'US$61M',
     timeframe: 'medium',
     priority: 10,
     potentials: ['Potencial Muy Alto', 'Potencial Alto', 'Potencial Alto', 'Potencial Alto'],
-    rcas: ['1.26', '0.3', '0.24', '0.13'],
+    rcas: ['3.2', '1.3', '0.4', '0.3'],
   },
   {
     id: 'servicios-salud',
@@ -196,7 +196,7 @@ const FACTS: SectorFacts[] = [
     timeframe: 'medium',
     priority: 12,
     potentials: ['Potencial Muy Alto', 'Potencial Alto', 'Potencial Alto', 'Potencial Alto'],
-    rcas: ['1.96', '0.81', '0.68', '1.27'],
+    rcas: ['2', '1.3', '0.8', '0.7'],
   },
   {
     id: 'turismo',
@@ -204,7 +204,7 @@ const FACTS: SectorFacts[] = [
     image: turismoImg,
     investment: 'US$971.9M',
     employment: '162.5K',
-    growth: '8.7%',
+    growth: '4.5%',
     exports: 'US$1,809.8M',
     timeframe: 'medium',
     priority: 13,
@@ -438,14 +438,14 @@ const COPY: Localized<SectorCopy[]> = {
             'Preparaciones opacificantes para exámenes radiológicos; reactivos de diagnóstico concebidos para usar en el paciente.',
         },
         {
-          title: '300432 · Medicamentos con corticosteroides',
-          description:
-            'Medicamentos que contengan hormonas corticosteroides, sus derivados o análogos estructurales, dosificados o acondicionados para la venta al por menor. Incluye los de administración transdérmica.',
-        },
-        {
           title: '300420 · Medicamentos con antibióticos',
           description:
             'Medicamentos que contengan antibióticos, dosificados o en formas o envases para la venta al por menor (exc. los que contengan penicilinas o derivados con estructura del ácido penicilánico, o estreptomicinas o sus derivados). Incluye los de administración transdérmica.',
+        },
+        {
+          title: '300432 · Medicamentos con corticosteroides',
+          description:
+            'Medicamentos que contengan hormonas corticosteroides, sus derivados o análogos estructurales, dosificados o acondicionados para la venta al por menor. Incluye los de administración transdérmica.',
         },
       ],
       advantages: [
@@ -551,24 +551,27 @@ const COPY: Localized<SectorCopy[]> = {
       description:
         'Manufactura de componentes eléctricos y electrónicos para la industria automotriz',
       highlights: ['Equipo industrial', 'Reparación de maquinaria', 'Equipo industrial', 'Eléctrico - electrónico'],
-      growthLabel: 'CAGR Ingresos 2014–2024',
+      growthLabel: 'CAGR Exportaciones 2015–2025',
       opportunities: [
+        {
+          title: '401219 · Protectores y bandas de rodadura de caucho',
+          description:
+            'Bandajes, bandas de rodadura para neumáticos y protectores ("flaps"), de caucho.',
+        },
         {
           title: '854430 · Juegos de cables para medios de transporte',
           description:
             'Juegos de cables para bujías de encendido y demás juegos de cables de los tipos utilizados en los medios de transporte.',
         },
         {
-          title: '870790 · Carrocerías para vehículos',
-          description: 'Carrocerías para vehículos.',
+          title: '851180 · Aparatos de encendido o arranque para motores',
+          description:
+            'Aparatos y dispositivos eléctricos de encendido o arranque para motores (magnetos, bobinas, bujías, motores de arranque, alternadores y reguladores).',
         },
         {
-          title: '842123 · Filtros de aceite o combustible para motores',
-          description: 'Filtros de aceite o combustible para motores.',
-        },
-        {
-          title: '870893 · Embragues y sus partes',
-          description: 'Embragues y sus partes.',
+          title: '700721 · Vidrio de seguridad laminado para vehículos',
+          description:
+            'Vidrio de seguridad contrachapado (laminado), con dimensiones y formatos para automóviles, aeronaves, barcos u otros vehículos.',
         },
       ],
       advantages: [
@@ -601,6 +604,11 @@ const COPY: Localized<SectorCopy[]> = {
           description: 'Torres y castilletes, de fundición, hierro o acero.',
         },
         {
+          title: '730810 · Puentes y estructuras para puentes',
+          description:
+            'Construcciones de fundición, hierro o acero, destinadas a la construcción de puentes y sus partes, incluidos los elementos estructurales preparados para su montaje e instalación.',
+        },
+        {
           title: '730890 · Otras construcciones y partes de construcciones, de hierro o acero',
           description:
             'Construcciones y partes de construcciones, de fundición, hierro o acero (exc. puentes y partes de puentes; torres y castilletes; puertas, ventanas y sus marcos, contramarcos y umbrales; material de andamiaje, encofrado, apeo o apuntalamiento).',
@@ -609,11 +617,6 @@ const COPY: Localized<SectorCopy[]> = {
           title: '730840 · Material de andamiaje, encofrado, apeo o apuntalamiento',
           description:
             'Material de andamiaje, encofrado, apeo o apuntalamiento (exc. tablestacas compuestas y paneles de encofrado para hormigón vertido in situ que tengan las características de moldes).',
-        },
-        {
-          title: '730810 · Puentes y estructuras para puentes',
-          description:
-            'Construcciones de fundición, hierro o acero, destinadas a la construcción de puentes y sus partes, incluidos los elementos estructurales preparados para su montaje e instalación.',
         },
       ],
       advantages: [
@@ -629,7 +632,7 @@ const COPY: Localized<SectorCopy[]> = {
       description:
         'Desarrollo turístico sostenible y turismo cultural',
       highlights: ['Turismo cultural', 'Ecoturismo', 'Operadores turísticos', 'Alojamientos'],
-      growthLabel: 'CAGR Ingresos 2014–2024',
+      growthLabel: 'CAGR Exportaciones 2015–2025',
       opportunities: [
         {
           title: 'Hoteles boutique',
@@ -884,14 +887,14 @@ const COPY: Localized<SectorCopy[]> = {
             'Opacifying preparations for X-ray examinations; diagnostic reagents designed to be administered to the patient.',
         },
         {
-          title: '300432 · Medicaments containing corticosteroids',
-          description:
-            'Medicaments containing corticosteroid hormones, their derivatives or structural analogues, put up in measured doses or packed for retail sale. Includes those for transdermal administration.',
-        },
-        {
           title: '300420 · Medicaments containing antibiotics',
           description:
             'Medicaments containing antibiotics, put up in measured doses or in forms or packings for retail sale (excl. containing penicillins or derivatives with a penicillanic acid structure, or streptomycins or their derivatives). Includes those for transdermal administration.',
+        },
+        {
+          title: '300432 · Medicaments containing corticosteroids',
+          description:
+            'Medicaments containing corticosteroid hormones, their derivatives or structural analogues, put up in measured doses or packed for retail sale. Includes those for transdermal administration.',
         },
       ],
       advantages: [
@@ -997,24 +1000,27 @@ const COPY: Localized<SectorCopy[]> = {
       description:
         'Manufacturing of electrical and electronic components for the automotive industry',
       highlights: ['Industrial equipment', 'Machinery repair', 'Industrial equipment', 'Electrical - electronic'],
-      growthLabel: 'Income CAGR 2014–2024',
+      growthLabel: 'Exports CAGR 2015–2025',
       opportunities: [
+        {
+          title: '401219 · Rubber tyre treads and tyre flaps',
+          description:
+            'Solid or cushion tyres, interchangeable tyre treads and tyre flaps, of rubber.',
+        },
         {
           title: '854430 · Wiring sets for means of transport',
           description:
             'Ignition wiring sets and other wiring sets of a kind used in means of transport.',
         },
         {
-          title: '870790 · Vehicle bodies',
-          description: 'Bodies for vehicles.',
+          title: '851180 · Ignition or starting equipment for engines',
+          description:
+            'Electrical ignition or starting equipment and devices for engines (magnetos, coils, spark plugs, starter motors, generators and regulators).',
         },
         {
-          title: '842123 · Oil or fuel filters for engines',
-          description: 'Oil or fuel filters for internal combustion engines.',
-        },
-        {
-          title: '870893 · Clutches and parts thereof',
-          description: 'Clutches and parts thereof.',
+          title: '700721 · Laminated safety glass for vehicles',
+          description:
+            'Laminated safety glass, of a size and shape suitable for incorporation in motor vehicles, aircraft, vessels or other vehicles.',
         },
       ],
       advantages: [
@@ -1047,6 +1053,11 @@ const COPY: Localized<SectorCopy[]> = {
           description: 'Towers and lattice masts, of cast iron, iron or steel.',
         },
         {
+          title: '730810 · Bridges and bridge sections',
+          description:
+            'Structures of cast iron, iron or steel for use in the construction of bridges and their parts, including structural elements prepared for assembly and installation.',
+        },
+        {
           title: '730890 · Other structures and parts of structures, of iron or steel',
           description:
             'Structures and parts of structures, of cast iron, iron or steel (excl. bridges and bridge sections; towers and lattice masts; doors, windows and their frames, thresholds; and scaffolding, shuttering, propping or pit-propping equipment).',
@@ -1055,11 +1066,6 @@ const COPY: Localized<SectorCopy[]> = {
           title: '730840 · Scaffolding, shuttering, propping or pit-propping equipment',
           description:
             'Scaffolding, shuttering, propping or pit-propping equipment (excl. composite sheet piling and formwork panels for poured-in-place concrete having the characteristics of moulds).',
-        },
-        {
-          title: '730810 · Bridges and bridge sections',
-          description:
-            'Structures of cast iron, iron or steel for use in the construction of bridges and their parts, including structural elements prepared for assembly and installation.',
         },
       ],
       advantages: [
@@ -1075,7 +1081,7 @@ const COPY: Localized<SectorCopy[]> = {
       description:
         'Sustainable tourism development and cultural tourism',
       highlights: ['Cultural tourism', 'Ecotourism', 'Tour operators', 'Accommodation'],
-      growthLabel: 'Income CAGR 2014–2024',
+      growthLabel: 'Exports CAGR 2015–2025',
       opportunities: [
         {
           title: 'Boutique hotels',

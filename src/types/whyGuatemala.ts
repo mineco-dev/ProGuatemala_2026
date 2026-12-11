@@ -11,7 +11,7 @@ export interface Statistic {
 export interface Advantage {
   icon: LucideIcon;
   title: string;
-  description: string;
+  /** Vinetas de la tarjeta; si traen "etiqueta: texto", la etiqueta se resalta. */
   details: string[];
   /** Clases tailwind del gradiente del icono, p.ej. "from-emerald-500 to-teal-600" */
   color: string;

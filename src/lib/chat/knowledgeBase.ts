@@ -287,8 +287,9 @@ export const buildKnowledgeBase = (language: Language): KnowledgeEntry[] => {
       id: `advantage-${advantage.title}`,
       category: 'advantage',
       title: advantage.title,
-      body: advantage.description,
+      body: bullets(advantage.details, advantage.details.length),
       keywords: [advantage.title, ...TOPIC_KEYWORDS.advantage, ...TOPIC_KEYWORDS.country],
+      related: advantage.details,
       link: '/why-guatemala',
     });
   }
@@ -298,7 +299,7 @@ export const buildKnowledgeBase = (language: Language): KnowledgeEntry[] => {
     category: 'advantage',
     title: label.whyTitle,
     body: `${label.whyBody}\n\n${bullets(
-      advantages[language].map((advantage) => `${advantage.title}: ${advantage.description}`),
+      advantages[language].map((advantage) => `${advantage.title}: ${advantage.details[0]}`),
       6,
     )}`,
     keywords: [...TOPIC_KEYWORDS.advantage, ...TOPIC_KEYWORDS.country],
