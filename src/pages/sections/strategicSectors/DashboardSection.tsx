@@ -8,7 +8,8 @@ export default function DashboardSection() {
 
   return (
     <section
-      className="py-16"
+      id="sectores-dashboard"
+      className="py-16 scroll-mt-20"
       style={{ background: 'linear-gradient(135deg, #C7B6D9 0%, #BBA4CE 50%, #A98FC4 100%)' }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

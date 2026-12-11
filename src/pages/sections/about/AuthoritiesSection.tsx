@@ -11,7 +11,8 @@ export default function AuthoritiesSection() {
 
   return (
     <section
-      className="py-20 relative overflow-hidden"
+      id="about-autoridades"
+      className="py-20 relative overflow-hidden scroll-mt-28"
       style={{
         backgroundImage:
           'repeating-linear-gradient(135deg, rgba(255,255,255,0.05) 0px, rgba(255,255,255,0.05) 2px, transparent 2px, transparent 14px), linear-gradient(135deg, #3DB08B 0%, #2E9070 55%, #257457 100%)',

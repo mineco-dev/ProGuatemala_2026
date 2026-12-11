@@ -26,7 +26,17 @@ const Header: React.FC = () => {
 
   const navigation: NavItem[] = [
     { name: t('nav.home'), href: '/' },
-    { name: t('nav.about'), href: '/about' },
+    {
+      name: t('nav.about'),
+      href: '/about',
+      sections: [
+        { id: 'about-servicios', name: t('about.nav.services') },
+        { id: 'about-beneficios', name: t('about.nav.benefits') },
+        { id: 'about-autoridades', name: t('about.nav.authorities') },
+        { id: 'equipo', name: t('about.nav.team') },
+        { id: 'about-estrategia', name: t('about.nav.strategy') },
+      ],
+    },
     {
       name: t('nav.why-guatemala'),
       href: '/why-guatemala',
@@ -43,6 +53,7 @@ const Header: React.FC = () => {
       href: '/strategic-sectors',
       sections: [
         { id: 'sectores-estrategicos', name: t('nav.sectors.strategic') },
+        { id: 'sectores-dashboard', name: t('nav.sectors.dashboard') },
         { id: 'ruta-del-chip', name: t('nav.sectors.rutaChip') },
       ],
     },

@@ -6,9 +6,9 @@
  *
  * @param id       id del elemento destino.
  * @param offset   pixeles que se dejan libres arriba (para el header fijo).
- * @param duration duracion en milisegundos (rapido pero visible por defecto).
+ * @param duration duracion en milisegundos (corta, para que el clic se sienta inmediato).
  */
-export function smoothScrollTo(id: string, offset = 80, duration = 700): void {
+export function smoothScrollTo(id: string, offset = 80, duration = 300): void {
   const target = document.getElementById(id);
   if (!target) return;
 
@@ -17,13 +17,14 @@ export function smoothScrollTo(id: string, offset = 80, duration = 700): void {
   const distance = endY - startY;
   let startTime: number | null = null;
 
-  // Aceleracion y desaceleracion suaves para que se aprecie el recorrido.
-  const easeInOutQuad = (t: number) => (t < 0.5 ? 2 * t * t : 1 - (-2 * t + 2) ** 2 / 2);
+  // Arranca a toda velocidad y frena al final: el recorrido empieza en el
+  // mismo instante del clic, sin la pausa inicial de un ease-in.
+  const easeOutCubic = (t: number) => 1 - (1 - t) ** 3;
 
   const step = (timestamp: number) => {
     if (startTime === null) startTime = timestamp;
     const progress = Math.min((timestamp - startTime) / duration, 1);
-    window.scrollTo(0, startY + distance * easeInOutQuad(progress));
+    window.scrollTo(0, startY + distance * easeOutCubic(progress));
     if (progress < 1) requestAnimationFrame(step);
   };
 

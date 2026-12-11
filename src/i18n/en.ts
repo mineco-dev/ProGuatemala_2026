@@ -9,6 +9,7 @@ export const en = {
   'nav.why-guatemala': 'Why Guatemala',
   'nav.services': 'Services',
   'nav.sectors': 'Investment Sectors',
+  'nav.sections': 'Page sections',
   'nav.about': 'About Us',
   'nav.resources': 'Resources',
   'nav.press': 'Press',
@@ -100,6 +101,7 @@ export const en = {
   'common.filter': 'Filter',
   'common.all': 'All',
   'common.loading': 'Loading...',
+  'common.loadingDashboard': 'Loading dashboard',
   'common.error': 'Error',
   'common.success': 'Success',
   'common.warning': 'Warning',
@@ -200,6 +202,11 @@ export const en = {
   'about.vision.eyebrow': 'Aspiration',
   'about.vision.title': 'Vision',
   'about.vision.body': 'To be recognized as the most effective investment promotion agency in Central America, positioning Guatemala as the preferred destination for foreign direct investment in the region through exceptional service and measurable results.',
+  'about.nav.services': 'Services',
+  'about.nav.benefits': 'Benefits',
+  'about.nav.authorities': 'Leadership',
+  'about.nav.team': 'Team',
+  'about.nav.strategy': 'National Strategy',
   'about.services.title': 'Our Services',
   'about.values.title': 'Our Values',
   'about.values.subtitle': 'The principles that guide our daily work',
@@ -459,6 +466,7 @@ export const en = {
   // --- Sectors tab submenu ---
   'nav.sectors.strategic': 'Strategic Sectors',
   'nav.sectors.rutaChip': 'Chip Route',
+  'nav.sectors.dashboard': 'Dashboard',
 
   // --- Ruta del Chip section (Sectors page) ---
   'rutaChip.sectionTitle': 'Ruta del Chip',
