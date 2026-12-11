@@ -8,7 +8,10 @@ export default function StrategyDownloadSection() {
   const { t, language } = useLanguage();
 
   return (
-    <section className="relative overflow-hidden py-16 bg-primary-500 text-white">
+    <section
+      id="about-estrategia"
+      className="relative overflow-hidden py-16 bg-primary-500 text-white scroll-mt-28"
+    >
       <div
         className="absolute inset-0 bg-cover bg-center"
         style={{ backgroundImage: `url(${ctaStrip})` }}

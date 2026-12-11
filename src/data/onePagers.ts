@@ -1,10 +1,22 @@
 import type { Localized } from '@/i18n';
 
+// Los one pagers de regimenes especiales no se publican en el portal: viven en
+// el repo bajo `src/assets/files/regimenes/` y Vite los resuelve a una URL
+// final con hash, igual que los PDF de `home.ts`.
+import freeZonesEs from '@/assets/files/regimenes/es/ZONAS FRANCAS.pdf';
+import freeZonesEn from '@/assets/files/regimenes/en/FREE TRADE ZONES.pdf';
+import zdeepEs from '@/assets/files/regimenes/es/ZDEEP.pdf';
+import zdeepEn from '@/assets/files/regimenes/en/ZDEEP.pdf';
+import exportLawEs from '@/assets/files/regimenes/es/LEY FOMENTO ACTIVIDAD EXPORTADORA.pdf';
+import exportLawEn from '@/assets/files/regimenes/en/LAW FOR THE PROMOTION AND DEVELOPMENT OF EXPORT.pdf';
+
 /**
- * Origen de los PDF institucionales de ProGuatemala: viven en el portal del
- * Ministerio de Economia y quien los publica y actualiza es el proyecto
- * `proguatemala-landing`. Las rutas de este archivo son copia de las suyas, y
- * es ahi donde hay que mirar cuando se sustituye un documento.
+ * Origen de los PDF institucionales de ProGuatemala: casi todos viven en el
+ * portal del Ministerio de Economia y quien los publica y actualiza es el
+ * proyecto `proguatemala-landing`. Las rutas de este archivo son copia de las
+ * suyas, y es ahi donde hay que mirar cuando se sustituye un documento. La
+ * excepcion son los tres one pagers de regimenes especiales, que se importan
+ * del repo (ver arriba).
  */
 const BASE = 'https://mineco.gob.gt';
 
@@ -68,22 +80,15 @@ export const onePagers = {
     en: `${EN}/ONE-PAGER-part-time-.pdf`,
   }),
 
-  freeZones: toUrls({
-    es: `${ES}/ONE-PAGER-ZONAS-FRANCAS.pdf`,
-    en: `${EN}/ONE-PAGER-ZONAS-FRANCAS-ingles.pdf`,
-  }),
+  // Los tres de abajo se sirven desde el repo, no desde el portal, asi que no
+  // pasan por `toUrls`: Vite ya entrega la URL final.
+  freeZones: { es: freeZonesEs, en: freeZonesEn },
 
   /** Zonas de Desarrollo Economico Especial Publica (Decreto 30-2008). */
-  zdeep: toUrls({
-    es: `${ES}/ONE-PAGER-ZDEEP-2026.pdf`,
-    en: `${EN}/ONE-PAGER-ingles-ZDEEP-2026.pdf`,
-  }),
+  zdeep: { es: zdeepEs, en: zdeepEn },
 
-  /** Ley de Maquila y reformas (Decreto 29-89). */
-  maquilaLaw: toUrls({
-    es: `${ES}/ONE-PAGER-29-89-LEY-MAQUILA-Y-REFORMAS-OTRAS-INDUSTRIAS-3-1.pdf`,
-    en: `${EN}/ONE-PAGER-29-89-LEY-MAQUILA-Y-REFORMAS-OTRAS-INDUSTRIAS-3-2.pdf`,
-  }),
+  /** Ley de Fomento de la Actividad Exportadora y de Maquila (Decreto 29-89). */
+  maquilaLaw: { es: exportLawEs, en: exportLawEn },
 } satisfies Record<string, LocalizedDocument>;
 
 /**

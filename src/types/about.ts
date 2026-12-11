@@ -26,7 +26,8 @@ export interface Value {
 export interface Person {
   name: string;
   position: string;
-  bio: string;
+  /** Solo se muestra en las autoridades; las tarjetas del equipo no la usan. */
+  bio?: string;
   email?: string;
   image?: string;
 }

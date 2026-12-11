@@ -9,7 +9,7 @@ export default function BenefitsSection() {
   const items = useLocalized(benefits);
 
   return (
-    <section className="py-16 bg-white">
+    <section id="about-beneficios" className="py-16 bg-white scroll-mt-28">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <SectionHeading
           title={t('services.benefits.title')}

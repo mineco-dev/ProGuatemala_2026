@@ -9,6 +9,7 @@ export const es = {
   'nav.why-guatemala': 'Por qué Guatemala',
   'nav.services': 'Servicios',
   'nav.sectors': 'Sectores de inversión',
+  'nav.sections': 'Secciones de la página',
   'nav.about': 'Nosotros',
   'nav.resources': 'Recursos',
   'nav.press': 'Prensa',
@@ -99,6 +100,7 @@ export const es = {
   'common.filter': 'Filtrar',
   'common.all': 'Todos',
   'common.loading': 'Cargando...',
+  'common.loadingDashboard': 'Cargando tablero',
   'common.error': 'Error',
   'common.success': 'Éxito',
   'common.warning': 'Advertencia',
@@ -199,6 +201,11 @@ export const es = {
   'about.vision.eyebrow': 'Aspiración',
   'about.vision.title': 'Visión',
   'about.vision.body': 'Ser reconocidos como la agencia de promoción de inversiones más efectiva de Centroamérica, posicionando a Guatemala como el destino preferido para la inversión extranjera directa en la región, gracias a nuestro servicio excepcional y resultados medibles.',
+  'about.nav.services': 'Servicios',
+  'about.nav.benefits': 'Beneficios',
+  'about.nav.authorities': 'Autoridades',
+  'about.nav.team': 'Equipo',
+  'about.nav.strategy': 'Estrategia Nacional',
   'about.services.title': 'Nuestros Servicios',
   'about.values.title': 'Nuestros Valores',
   'about.values.subtitle': 'Los principios que guían nuestro trabajo diario',
@@ -458,6 +465,7 @@ export const es = {
   // --- Submenu de la pestaña Sectores ---
   'nav.sectors.strategic': 'Sectores Estratégicos',
   'nav.sectors.rutaChip': 'Ruta del Chip',
+  'nav.sectors.dashboard': 'Tablero',
 
   // --- Sección Ruta del Chip (página de Sectores) ---
   'rutaChip.sectionTitle': 'Ruta del Chip',

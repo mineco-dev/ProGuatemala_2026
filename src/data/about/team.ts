@@ -1,5 +1,8 @@
 import type { Localized } from '@/i18n';
 import type { TeamGroup } from '@/types/about';
+import beatrizImg from '@/assets/images/equipo proguatemala/BEATRIZ.jpeg';
+import ingridImg from '@/assets/images/equipo proguatemala/INGRID.jpeg';
+import gabrielaImg from '@/assets/images/equipo proguatemala/GABRIELA.jpeg';
 import evelynImg from '@/assets/images/equipo proguatemala/EVELYN.jpg.jpeg';
 import priscillaImg from '@/assets/images/equipo proguatemala/PRISCILLA.jpg.jpeg';
 import julissaImg from '@/assets/images/equipo proguatemala/JULISSA.jpg.jpeg';
@@ -12,19 +15,26 @@ import mayteImg from '@/assets/images/equipo proguatemala/MAYTE.jpg.jpeg';
 export const team: Localized<TeamGroup[]> = {
   es: [
     {
-      title: 'Promoción y Aftercare',
+      title: 'Promoción de Inversión Extranjera Directa',
       members: [
+        {
+          name: 'Ignacio Padilla',
+          position: 'Líder',
+          email: 'jipadillas@mineco.gob.gt',
+        },
         {
           name: 'Beatriz Sánchez',
           position: 'Asesora de Atracción de Inversión Extranjera',
           bio: 'Licenciada en Relaciones Internacionales, con especialización en Organizaciones Internacionales y Comercio Exterior, con un Máster en Comercio Exterior por la Universidad de Valladolid en España. Cuenta con más de 10 años de experiencia en la promoción de inversiones y exportaciones. Ha organizado eventos internacionales, participación en ferias, gestión de misiones empresariales y ruedas de negocios B2B con compradores e inversionistas extranjeros.',
           email: 'mbsanchezp@mineco.gob.gt',
+          image: beatrizImg,
         },
         {
           name: 'Ingrid Chea',
           position: 'Asesora de Atracción de Inversión Extranjera',
           bio: 'Licenciada en Relaciones Internacionales con Maestría en Administración de Empresas de la Universidad Rafael Landívar. Cuenta con más de 10 años de experiencia en la atracción de comercio e inversiones trabajando en agencias internacionales de promoción en Guatemala para el Gobierno de México, Gobierno de Guatemala y cooperación internacional USAID. Ha trabajado de manera cercana con instituciones gubernamentales, cámaras de comercio y empresas multinacionales.',
           email: 'ilcheam@mineco.gob.gt',
+          image: ingridImg,
         },
         {
           name: 'Priscilla Ayapan',
@@ -38,6 +48,7 @@ export const team: Localized<TeamGroup[]> = {
           position: 'Asesora de Atracción de Inversión Extranjera',
           bio: 'Licenciada en Ciencia Política y Relaciones Internacionales, con una Maestría en Políticas Públicas con especialización en Gobernanza y Desarrollo por la Universidad Erasmo de Róterdam y la Universidad de York. Cuenta con trayectoria multisectorial, en los ámbitos público, privado y de cooperación internacional, con experiencia en planificación estratégica, gestión de proyectos, coordinación interinstitucional, investigación, prospección e inteligencia corporativa.',
           email: 'agmaldonadop@mineco.gob.gt',
+          image: gabrielaImg,
         },
         {
           name: 'Julissa Aquino',
@@ -49,7 +60,7 @@ export const team: Localized<TeamGroup[]> = {
       ],
     },
     {
-      title: 'Inteligencia de Inversión',
+      title: 'Inteligencia de Inversión Extranjera Directa',
       members: [
         {
           name: 'Diego Solares',
@@ -103,19 +114,26 @@ export const team: Localized<TeamGroup[]> = {
   ],
   en: [
     {
-      title: 'Promotion and Aftercare',
+      title: 'Foreign Direct Investment Promotion',
       members: [
+        {
+          name: 'Ignacio Padilla',
+          position: 'Lead',
+          email: 'jipadillas@mineco.gob.gt',
+        },
         {
           name: 'Beatriz Sánchez',
           position: 'Foreign Investment Attraction Advisor',
           bio: 'She holds a Bachelor’s degree in International Relations with a specialization in International Organizations and Foreign Trade, and a Master’s degree in Foreign Trade from Universidad de Valladolid, Spain. She has more than 10 years of experience in investment and export promotion. She has organized international events, trade fair participation, business missions and B2B matchmaking sessions with foreign buyers and investors.',
           email: 'mbsanchezp@mineco.gob.gt',
+          image: beatrizImg,
         },
         {
           name: 'Ingrid Chea',
           position: 'Foreign Investment Attraction Advisor',
           bio: 'She holds a Bachelor’s degree in International Relations and an MBA from Universidad Rafael Landívar. She has more than 10 years of experience in trade and investment attraction, working at international promotion agencies in Guatemala for the Government of Mexico, the Government of Guatemala and USAID international cooperation. She has worked closely with government institutions, chambers of commerce and multinational companies.',
           email: 'ilcheam@mineco.gob.gt',
+          image: ingridImg,
         },
         {
           name: 'Priscilla Ayapan',
@@ -129,6 +147,7 @@ export const team: Localized<TeamGroup[]> = {
           position: 'Foreign Investment Attraction Advisor',
           bio: 'She holds a Bachelor’s degree in Political Science and International Relations and a Master’s degree in Public Policy with a specialization in Governance and Development from Erasmus University Rotterdam and the University of York. She brings multisector experience across the public, private and international cooperation spheres, with a background in strategic planning, project management, inter-institutional coordination, research, prospecting and corporate intelligence.',
           email: 'agmaldonadop@mineco.gob.gt',
+          image: gabrielaImg,
         },
         {
           name: 'Julissa Aquino',
@@ -140,7 +159,7 @@ export const team: Localized<TeamGroup[]> = {
       ],
     },
     {
-      title: 'Investment Intelligence',
+      title: 'Foreign Direct Investment Intelligence',
       members: [
         {
           name: 'Diego Solares',

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Users, Coins, MapPin, Scale, Zap } from 'lucide-react';
+import { Coins, MapPin, Scale, Users, Zap } from 'lucide-react';
 import type { LucideIcon } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { useLocalized } from '@/hooks/useLocalized';
@@ -8,12 +8,26 @@ import advantagesBg from '@/assets/images/por-que-guatemala/POR QUE GUATEMALA-03
 
 /** Color de marca + icono por tarjeta (orden fijo de los datos). */
 const CARD_STYLES: Array<{ accent: string; icon: LucideIcon }> = [
-  { accent: '#2BB9DB', icon: Users },  // Talento joven -> cian
   { accent: '#FABE0D', icon: Coins },  // Macroeconomía -> dorado
   { accent: '#D7E3AA', icon: MapPin }, // Ubicación -> verde crema
-  { accent: '#BBA4CE', icon: Scale },  // Regímenes -> morado
+  { accent: '#2BB9DB', icon: Users },  // Talento humano -> cian
   { accent: '#3DB08B', icon: Zap },    // Energía -> verde
+  { accent: '#BBA4CE', icon: Scale },  // Regímenes -> morado
 ];
+
+/** Largo máximo del dato que abre la viñeta ("3.7%: ...") para resaltarlo. */
+const LEAD_MAX_LENGTH = 45;
+
+/** Separa la viñeta en dato destacado y resto; sin dato, el lead queda vacío. */
+function splitDetail(detail: string): { lead: string; rest: string } {
+  const separator = detail.indexOf(':');
+
+  if (separator === -1 || separator > LEAD_MAX_LENGTH) {
+    return { lead: '', rest: detail };
+  }
+
+  return { lead: detail.slice(0, separator), rest: detail.slice(separator + 1).trim() };
+}
 
 export default function AdvantagesSection() {
   const { t } = useLanguage();
@@ -69,7 +83,28 @@ export default function AdvantagesSection() {
 
                 <div className="w-10 h-[3px] rounded-full mb-4" style={{ background: accent }} />
 
-                <p className="text-sm text-gray-300 leading-relaxed">{advantage.description}</p>
+                <ul className="space-y-3">
+                  {advantage.details.map((detail) => {
+                    const { lead, rest } = splitDetail(detail);
+
+                    return (
+                      <li key={detail} className="flex gap-2.5 text-sm text-gray-300 leading-relaxed">
+                        <span
+                          className="mt-[0.45rem] w-1.5 h-1.5 rounded-full flex-shrink-0"
+                          style={{ background: accent }}
+                        />
+                        <span>
+                          {lead && (
+                            <span className="font-semibold" style={{ color: accent }}>
+                              {lead}:{' '}
+                            </span>
+                          )}
+                          {rest}
+                        </span>
+                      </li>
+                    );
+                  })}
+                </ul>
               </motion.div>
             );
           })}
