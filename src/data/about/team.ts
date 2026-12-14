@@ -18,11 +18,6 @@ export const team: Localized<TeamGroup[]> = {
       title: 'Promoción de Inversión Extranjera Directa',
       members: [
         {
-          name: 'Ignacio Padilla',
-          position: 'Líder',
-          email: 'jipadillas@mineco.gob.gt',
-        },
-        {
           name: 'Beatriz Sánchez',
           position: 'Asesora de Atracción de Inversión Extranjera',
           bio: 'Licenciada en Relaciones Internacionales, con especialización en Organizaciones Internacionales y Comercio Exterior, con un Máster en Comercio Exterior por la Universidad de Valladolid en España. Cuenta con más de 10 años de experiencia en la promoción de inversiones y exportaciones. Ha organizado eventos internacionales, participación en ferias, gestión de misiones empresariales y ruedas de negocios B2B con compradores e inversionistas extranjeros.',
@@ -116,11 +111,6 @@ export const team: Localized<TeamGroup[]> = {
     {
       title: 'Foreign Direct Investment Promotion',
       members: [
-        {
-          name: 'Ignacio Padilla',
-          position: 'Lead',
-          email: 'jipadillas@mineco.gob.gt',
-        },
         {
           name: 'Beatriz Sánchez',
           position: 'Foreign Investment Attraction Advisor',

@@ -2,11 +2,66 @@ import { motion } from 'framer-motion';
 import { Mail, User } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { useLocalized } from '@/hooks/useLocalized';
-import { team } from '@/data/about';
+import { lead, team } from '@/data/about';
+import type { Person } from '@/types/about';
+
+interface PersonCardProps {
+  person: Person;
+  delay?: number;
+}
+
+/** Tarjeta de una persona del equipo. Se usa para el lider y para cada integrante. */
+function PersonCard({ person, delay = 0 }: PersonCardProps) {
+  return (
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      whileInView={{ opacity: 1, y: 0 }}
+      viewport={{ once: true }}
+      transition={{ duration: 0.6, delay }}
+      className="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col"
+    >
+      {/* Avatar: foto si existe, de lo contrario circulo solido neutro.
+          Las fotos son de cuerpo entero, por eso se anclan arriba
+          (object-top) para encuadrar el rostro. */}
+      <div className="w-28 h-28 rounded-full overflow-hidden mb-6 shadow-md bg-slate-600 flex items-center justify-center shrink-0">
+        {person.image ? (
+          <img
+            src={person.image}
+            alt={person.name}
+            className="w-full h-full object-cover object-top"
+          />
+        ) : (
+          <User className="w-12 h-12 text-white/70" />
+        )}
+      </div>
+
+      <h4 className="text-xl font-bold text-gray-900 mb-1">{person.name}</h4>
+      <p className="font-semibold mb-4" style={{ color: '#3DB08B' }}>
+        {person.position}
+      </p>
+
+      {person.email && (
+        <div className="flex items-center gap-2 mt-auto pt-2">
+          <div className="p-2 rounded-lg shrink-0" style={{ background: '#11223B' }}>
+            <Mail className="w-4 h-4 text-white" />
+          </div>
+          <a
+            href={`mailto:${person.email}`}
+            className="text-sm font-medium hover:underline break-all"
+            style={{ color: '#3DB08B' }}
+          >
+            {person.email}
+          </a>
+        </div>
+      )}
+    </motion.div>
+  );
+}
 
 export default function TeamSection() {
   const { t } = useLanguage();
   const groups = useLocalized(team);
+  const leadPerson = useLocalized(lead);
 
   return (
     <section id="equipo" className="py-16 bg-white scroll-mt-28">
@@ -45,53 +100,31 @@ export default function TeamSection() {
 
               <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
                 {group.members.map((member, index) => (
-                  <motion.div
-                    key={member.name}
-                    initial={{ opacity: 0, y: 30 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: true }}
-                    transition={{ duration: 0.6, delay: index * 0.1 }}
-                    className="bg-white border border-gray-200 rounded-2xl p-8 shadow-sm hover:shadow-xl transition-all duration-500 flex flex-col"
-                  >
-                    {/* Avatar: foto si existe, de lo contrario circulo solido neutro.
-                        Las fotos son de cuerpo entero, por eso se anclan arriba
-                        (object-top) para encuadrar el rostro. */}
-                    <div className="w-28 h-28 rounded-full overflow-hidden mb-6 shadow-md bg-slate-600 flex items-center justify-center shrink-0">
-                      {member.image ? (
-                        <img
-                          src={member.image}
-                          alt={member.name}
-                          className="w-full h-full object-cover object-top"
-                        />
-                      ) : (
-                        <User className="w-12 h-12 text-white/70" />
-                      )}
-                    </div>
-
-                    <h4 className="text-xl font-bold text-gray-900 mb-1">{member.name}</h4>
-                    <p className="font-semibold mb-4" style={{ color: '#3DB08B' }}>
-                      {member.position}
-                    </p>
-
-                    {member.email && (
-                      <div className="flex items-center gap-2 mt-auto pt-2">
-                        <div className="p-2 rounded-lg shrink-0" style={{ background: '#11223B' }}>
-                          <Mail className="w-4 h-4 text-white" />
-                        </div>
-                        <a
-                          href={`mailto:${member.email}`}
-                          className="text-sm font-medium hover:underline break-all"
-                          style={{ color: '#3DB08B' }}
-                        >
-                          {member.email}
-                        </a>
-                      </div>
-                    )}
-                  </motion.div>
+                  <PersonCard key={member.name} person={member} delay={index * 0.1} />
                 ))}
               </div>
             </div>
           ))}
+
+          {/* El lider va en su propio bloque al final: no integra ninguno de
+              los equipos de trabajo. */}
+          <div>
+            <motion.h3
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.5 }}
+              className="text-2xl md:text-3xl font-bold mb-8 flex items-center gap-4"
+              style={{ color: '#11223B' }}
+            >
+              <span className="h-7 w-1.5 rounded-full shrink-0" style={{ background: '#3DB08B' }} />
+              {t('about.team.lead')}
+            </motion.h3>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+              <PersonCard person={leadPerson} />
+            </div>
+          </div>
         </div>
       </div>
     </section>

@@ -5,6 +5,7 @@ import {
   CtaSection,
   DashboardSection,
   HeroSection,
+  OpportunityMapSection,
   RutaDelChipSection,
 } from './sections/strategicSectors';
 
@@ -12,6 +13,7 @@ import {
 const SECTIONS: SectionNavItem[] = [
   { id: 'sectores-estrategicos', label: 'nav.sectors.strategic' },
   { id: 'sectores-dashboard', label: 'nav.sectors.dashboard' },
+  { id: 'mapa-oportunidades', label: 'nav.sectors.opportunityMap' },
   { id: 'ruta-del-chip', label: 'nav.sectors.rutaChip' },
 ];
 
@@ -26,6 +28,7 @@ export default function StrategicSectors() {
         <SectorsCarousel />
         <DashboardSection />
       </div>
+      <OpportunityMapSection />
       <RutaDelChipSection />
       <CtaSection />
     </div>

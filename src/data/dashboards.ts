@@ -24,6 +24,16 @@ export const dashboards = {
   },
 
   /**
+   * Mapa de oportunidades sectoriales. Va debajo del tablero de sectores
+   * estrategicos. Solo el libro en ingles lleva el filtro `publish=yes`
+   * (ver OpportunityMapSection), tal como viene en el embed publicado.
+   */
+  opportunityMap: {
+    es: 'Mapadeoportunidades_17937261404580/Portada',
+    en: 'SectoralOpportunityMap/Cover',
+  },
+
+  /**
    * Estadisticas departamentales (por que Guatemala). Ya hay un libro por
    * idioma publicado: el espanol se republico como "...atractivosEspaol2026/
    * EstadsticasDepartamentales" y ahora existe el ingles

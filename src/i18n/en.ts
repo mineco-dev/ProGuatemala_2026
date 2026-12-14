@@ -16,7 +16,7 @@ export const en = {
   'nav.contact': 'Contact',
   
   // Home Page
-  'home.hero.title': 'The time to invest in Guatemala is',
+  'home.hero.title': 'Guatemala, your next investment destination',
   'home.hero.highlight': 'now',
   'home.hero.subtitle': 'We accompany you at every stage of your investment with specialized services and the institutional support you need to grow.',
   'home.hero.download': 'Download Investor Guide',
@@ -213,6 +213,7 @@ export const en = {
   'about.authorities.title': 'Our Leadership',
   'about.authorities.subtitle': 'Leadership committed to promoting investment in Guatemala',
   'about.team.title': 'National Agency for Foreign Direct Investment Attraction',
+  'about.team.lead': 'Lead',
   'about.team.subtitle': 'The Agency proactively promotes investment, provides investment intelligence and offers technical advice to investors, working across three key areas: Investment Intelligence, Investment Promotion and Aftercare.',
   'about.strategy.title': 'National Foreign Direct Investment Attraction Strategy',
   'about.strategy.subtitle': 'Download our full strategy for economic development and foreign direct investment attraction in Guatemala',
@@ -376,6 +377,9 @@ export const en = {
   'sectors.dashboard.name': 'Strategic Sectors',
   'sectors.dashboard.title': 'Guatemala: Strategic Sectors for Investment',
   'sectors.dashboard.subtitle': 'Explore production, employment, income and foreign trade indicators of the country’s strategic sectors',
+  'sectors.opportunityMap.name': 'Sectoral Opportunity Map',
+  'sectors.opportunityMap.title': 'Sectoral Opportunity Map',
+  'sectors.opportunityMap.subtitle': 'Explore the investment opportunities identified by sector and territory',
   'sectors.onePagers.title': 'Sector documents',
   'sectors.onePagers.subtitle': 'Download the sector document for each strategic sector with its key figures and opportunities.',
   'sectors.onePagers.download': 'Download sector document',
@@ -467,6 +471,7 @@ export const en = {
   'nav.sectors.strategic': 'Strategic Sectors',
   'nav.sectors.rutaChip': 'Chip Route',
   'nav.sectors.dashboard': 'Dashboard',
+  'nav.sectors.opportunityMap': 'Opportunity Map',
 
   // --- Ruta del Chip section (Sectors page) ---
   'rutaChip.sectionTitle': 'Ruta del Chip',

@@ -16,7 +16,7 @@ export const es = {
   'nav.contact': 'Contacto',
   
   // Home Page
-  'home.hero.title': 'El momento de invertir en Guatemala es',
+  'home.hero.title': 'El momento de invertir en Guatemala es ahora',
   'home.hero.highlight': 'ahora',
   'home.hero.subtitle': 'Te acompañamos en cada etapa de tu inversión con servicios especializados y el respaldo institucional que necesitas para crecer.',
   'home.hero.download': 'Descargar Guía del Inversionista',
@@ -212,6 +212,7 @@ export const es = {
   'about.authorities.title': 'Nuestras Autoridades',
   'about.authorities.subtitle': 'Liderazgo comprometido con la promoción de inversiones en Guatemala',
   'about.team.title': 'Agencia Nacional de Atracción de Inversión Extranjera Directa',
+  'about.team.lead': 'Líder',
   'about.team.subtitle': 'La Agencia se dedica proactivamente a la promoción de inversiones, inteligencia de inversión y asesoría técnica a inversionistas, trabajando en tres áreas clave: Inteligencia de Inversión, Promoción de Inversiones y Aftercare.',
   'about.strategy.title': 'Estrategia Nacional de Atracción de Inversión Extranjera Directa',
   'about.strategy.subtitle': 'Descarga nuestra estrategia completa para el desarrollo económico y la atracción de inversión extranjera directa en Guatemala',
@@ -375,6 +376,9 @@ export const es = {
   'sectors.dashboard.name': 'Sectores Estratégicos',
   'sectors.dashboard.title': 'Guatemala: Sectores estratégicos para la inversión',
   'sectors.dashboard.subtitle': 'Explore indicadores de producción, empleo, ingresos y comercio exterior de los sectores estratégicos del país',
+  'sectors.opportunityMap.name': 'Mapa de oportunidades sectoriales',
+  'sectors.opportunityMap.title': 'Mapa de oportunidades sectoriales',
+  'sectors.opportunityMap.subtitle': 'Explore las oportunidades de inversión identificadas por sector y territorio',
   'sectors.onePagers.title': 'Documentos sectoriales',
   'sectors.onePagers.subtitle': 'Descarga el documento sectorial de cada sector estratégico con sus cifras y oportunidades clave.',
   'sectors.onePagers.download': 'Descargar documento sectorial',
@@ -466,6 +470,7 @@ export const es = {
   'nav.sectors.strategic': 'Sectores Estratégicos',
   'nav.sectors.rutaChip': 'Ruta del Chip',
   'nav.sectors.dashboard': 'Tablero',
+  'nav.sectors.opportunityMap': 'Mapa de oportunidades',
 
   // --- Sección Ruta del Chip (página de Sectores) ---
   'rutaChip.sectionTitle': 'Ruta del Chip',
