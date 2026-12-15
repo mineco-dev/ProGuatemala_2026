@@ -1,8 +1,13 @@
 import { motion } from 'framer-motion';
+import { Link } from 'react-router-dom';
 import { ArrowRight } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { guatemalaAdvantages } from '@/data/home';
 import advantagesBg from '@/assets/images/inicio/advantages-bg.jpg';
+
+/** Estilo compartido del boton "Conoce mas", sea PDF o ruta interna. */
+const ctaClassName =
+  'mt-auto inline-flex items-center gap-2 self-start rounded-full px-5 py-2.5 text-xs font-bold uppercase tracking-wider transition-all duration-300 hover:gap-3';
 
 /** Separa el primer termino del titulo para darle el acento dorado del diseno. */
 function splitTitle(title: string): [string, string] {
@@ -39,8 +44,8 @@ export default function AdvantagesSection() {
           {guatemalaAdvantages.map((advantage, index) => {
             const [firstWord, restWords] = splitTitle(t(advantage.titleKey));
             const Icon = advantage.icon;
-            // PDF del idioma activo; si falta, se usa el otro idioma y, si no
-            // hay ninguno, se oculta el boton "Conoce mas".
+            // PDF del idioma activo; si falta, se usa el otro idioma. Si no
+            // hay ninguno ni `linkTo`, se oculta el boton "Conoce mas".
             const docUrl = advantage.docUrl[language] ?? advantage.docUrl.es ?? advantage.docUrl.en;
 
             return (
@@ -78,19 +83,29 @@ export default function AdvantagesSection() {
                   ))}
                 </ul>
 
-                {docUrl && (
+                {advantage.linkTo ? (
+                  <Link
+                    to={advantage.linkTo}
+                    aria-label={`${t('common.learn-more')}: ${t(advantage.titleKey)}`}
+                    className={ctaClassName}
+                    style={{ background: advantage.iconBg, color: '#11223B' }}
+                  >
+                    {t('common.learn-more')}
+                    <ArrowRight className="w-4 h-4" />
+                  </Link>
+                ) : docUrl ? (
                   <a
                     href={docUrl}
                     target="_blank"
                     rel="noopener noreferrer"
                     aria-label={`${t('common.learn-more')}: ${t(advantage.titleKey)}`}
-                    className="mt-auto inline-flex items-center gap-2 self-start rounded-full px-5 py-2.5 text-xs font-bold uppercase tracking-wider transition-all duration-300 hover:gap-3"
+                    className={ctaClassName}
                     style={{ background: advantage.iconBg, color: '#11223B' }}
                   >
                     {t('common.learn-more')}
                     <ArrowRight className="w-4 h-4" />
                   </a>
-                )}
+                ) : null}
               </motion.div>
             );
           })}

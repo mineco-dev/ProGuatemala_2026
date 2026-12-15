@@ -32,7 +32,7 @@ const COPY: Localized<Array<Pick<Advantage, 'title' | 'details'>>> = {
       details: [
         'Puerta de entrada al mercado más grande de Latinoamérica, México: PIB en 2025 de US$1.83 billones',
         'Cercanía y Tratado de Libre Comercio con Estados Unidos, la mayor economía del mundo, cuyo PIB alcanzó US$30.77 billones en 2025',
-        'Oportunidad de acceso al mercado centroamericano con un PIB conjunto de más de US$413,677 millones, desde el país con la economía más grande de la región',
+        'Oportunidad de acceso al mercado centroamericano con un PIB conjunto de más de US$413,677 millones',
         'Conectividad: 2 aeropuertos internacionales, 9 aeródromos locales, 19 líneas de carga operando',
         'La mayor operación de carga marítima en Centroamérica (40.4%) en 3 puertos marítimos principales: Santo Tomás de Castilla y Puerto Barrios en el Atlántico y Puerto Quetzal en el Pacífico',
         'Unión Aduanera entre Guatemala, Honduras y El Salvador, con un intercambio comercial intrarregional de más de US$6,497 millones (2025)',
@@ -88,7 +88,7 @@ const COPY: Localized<Array<Pick<Advantage, 'title' | 'details'>>> = {
       details: [
         'Gateway to the largest market in Latin America, Mexico: 2025 GDP of US$1.83 trillion',
         'Proximity and a Free Trade Agreement with the United States, the largest economy in the world, whose GDP reached US$30.77 trillion in 2025',
-        'Access to the Central American market with a combined GDP of more than US$413,677 million, from the country with the largest economy in the region',
+        'Access to the Central American market with a combined GDP of more than US$413,677 million',
         'Connectivity: 2 international airports, 9 local airfields, 19 cargo lines in operation',
         'The largest maritime cargo operation in Central America (40.4%) across 3 main seaports: Santo Tomás de Castilla and Puerto Barrios on the Atlantic and Puerto Quetzal on the Pacific',
         'Customs Union between Guatemala, Honduras and El Salvador, with intraregional trade of more than US$6,497 million (2025)',
@@ -118,7 +118,7 @@ const COPY: Localized<Array<Pick<Advantage, 'title' | 'details'>>> = {
       title: 'Special regimes',
       details: [
         'Three special regimes for manufacturing, processing, service provision and technology activities',
-        'Tax and customs exemptions that strengthen competitiveness and reduce operating costs',
+        'Tax and customs exemptions that strengthen competitiveness and reduce operations costs',
         'Flexibility to set up operations anywhere in the country or within defined geographic areas',
         'A specialized legal framework through the Export and Maquila Activity Promotion and Development Law, the Free Trade Zones Law and the Public Special Economic Development Zones (ZDEEP)',
       ],

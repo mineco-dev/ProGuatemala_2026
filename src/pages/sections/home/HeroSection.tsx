@@ -7,6 +7,7 @@ import { onePagers } from '@/data/onePagers';
 import heroBannerEs from '@/assets/images/inicio/BANNER-ESP.jpg';
 import heroBannerEn from '@/assets/images/inicio/en/BANNER-ENG.jpg';
 import heroVideo from '@/assets/videos/video-institucional.mp4';
+import heroVideoPoster from '@/assets/images/inicio/video-institucional-poster.jpg';
 
 /**
  * Borde izquierdo del bloque de texto horneado en cada banner, medido sobre
@@ -77,6 +78,7 @@ export default function HeroSection() {
           <video
             ref={videoRef}
             src={heroVideo}
+            poster={heroVideoPoster}
             preload="none"
             playsInline
             controls={hasStarted}
@@ -96,7 +98,7 @@ export default function HeroSection() {
               className="absolute inset-0 group flex items-center justify-center focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-inset"
             >
               <span
-                className="flex items-center justify-center rounded-full bg-white shadow-lg transition duration-300 group-hover:bg-yellow-500 group-hover:scale-105"
+                className="flex items-center justify-center rounded-full bg-white/40 backdrop-blur-sm shadow-lg transition duration-300 group-hover:bg-yellow-500/90 group-hover:scale-105"
                 style={{ width: '6.15cqw', height: '6.15cqw' }}
               >
                 <Play

@@ -12,7 +12,6 @@ import {
 /** Subsecciones navegables, en su orden de aparicion. */
 const SECTIONS: SectionNavItem[] = [
   { id: 'sectores-estrategicos', label: 'nav.sectors.strategic' },
-  { id: 'sectores-dashboard', label: 'nav.sectors.dashboard' },
   { id: 'mapa-oportunidades', label: 'nav.sectors.opportunityMap' },
   { id: 'ruta-del-chip', label: 'nav.sectors.rutaChip' },
 ];

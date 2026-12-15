@@ -27,13 +27,12 @@ type ServiceCopy = Pick<Service, 'title' | 'description' | 'features' | 'cta'>;
 const COPY: Localized<ServiceCopy[]> = {
   es: [
     {
-      title: 'Promoción de inversiones',
+      title: 'Promoción de Inversiones',
       description:
         'Se brinda orientación personalizada en cada etapa del proceso de inversión, incluyendo la organización de reuniones con actores clave del sector público y privado para avanzar en los proyectos de inversión. Se brinda apoyo a las empresas extranjeras en el establecimiento de operaciones, acompañamiento en procedimientos regulatorios, legales y administrativos.',
       features: [
         'Asesoría profesional y gratuita',
         'Información estratégica para la toma de decisiones según requerimiento del inversionista',
-        'Servicios especializados de softlanding para facilitar procesos legales y administrativos de establecimiento de empresas extranjeras en el país',
         'Atención uno a uno, a requerimientos específicos de cada empresa y sector',
       ],
       cta: 'Explorar oportunidades',
@@ -86,7 +85,6 @@ const COPY: Localized<ServiceCopy[]> = {
       features: [
         'Professional advisory services, free of charge',
         'Strategic information for decision-making, tailored to what the investor needs',
-        'Specialized softlanding services to ease the legal and administrative steps of establishing foreign companies in the country',
         'One-to-one support for the specific needs of each company and sector',
       ],
       cta: 'Explore opportunities',
@@ -98,7 +96,7 @@ const COPY: Localized<ServiceCopy[]> = {
       features: [
         'Specialized advisory services throughout the establishment process in the country',
         'Guidance through legal procedures, permits and licenses',
-        'Support for establishing and operating foreign companies',
+        'Guidance on the establishment and operation of foreign companies',
         'Support in establishing connections with key institutional stakeholders',
       ],
       cta: 'Request support',
@@ -111,7 +109,7 @@ const COPY: Localized<ServiceCopy[]> = {
         'Analysis of market trends and macroeconomic dynamics',
         'Sector profiles covering investment opportunities in strategic industries',
         'Infographics and visual materials that summarize key data at a glance',
-        'Strategic country- and department-level information showing competitive advantages',
+        'Strategic country and department-level information showcasing competitive advantages',
         'Specialized information on request, tailored to the investor’s needs',
       ],
       cta: 'Request analysis',

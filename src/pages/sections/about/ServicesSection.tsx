@@ -4,6 +4,7 @@ import { Target } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { useLocalized } from '@/hooks/useLocalized';
 import { pillars, services } from '@/data/about';
+import ServiceBenefits from './ServiceBenefits';
 
 export default function ServicesSection() {
   const { t } = useLanguage();
@@ -55,7 +56,7 @@ export default function ServicesSection() {
                   >
                     {pillar.title}
                   </h3>
-                  <p className="text-slate-600 text-sm leading-relaxed">{pillar.description}</p>
+                  <p className="text-slate-600 text-sm leading-relaxed text-justify">{pillar.description}</p>
                 </div>
               </motion.div>
             );
@@ -128,7 +129,7 @@ export default function ServicesSection() {
                     </h2>
                   </div>
 
-                  <p className="text-gray-600 leading-relaxed text-base">
+                  <p className="text-gray-600 leading-relaxed text-base text-justify">
                     {currentService.description}
                   </p>
                 </div>
@@ -162,6 +163,11 @@ export default function ServicesSection() {
             </div>
           </motion.div>
         </AnimatePresence>
+
+        {/* Beneficios: ya no es una subseccion navegable, cierra Servicios. */}
+        <div className="mt-16 pt-14 border-t border-slate-200/80">
+          <ServiceBenefits />
+        </div>
       </div>
     </section>
   );

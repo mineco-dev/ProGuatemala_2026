@@ -12,13 +12,8 @@ const Footer: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
           {/* Brand */}
-          <div className="space-y-4 flex flex-col items-center">
-            <div className="flex items-center justify-center">
-              <BrandLogos variant="white" imgClassName="h-14 sm:h-16 w-auto" className="gap-4" />
-            </div>
-            <p className="text-gray-400 text-sm">
-              {t('footer.description')}
-            </p>
+          <div className="flex flex-col items-center justify-center">
+            <BrandLogos variant="white" imgClassName="h-24 sm:h-28 w-auto" className="gap-5" />
           </div>
 
           {/* Contact */}

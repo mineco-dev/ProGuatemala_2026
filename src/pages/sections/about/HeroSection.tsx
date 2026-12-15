@@ -60,7 +60,7 @@ export default function HeroSection() {
                 <Icon className="w-6 h-6 text-white" />
               </div>
               <h3 className="text-gray-900 font-bold text-lg mb-2">{t(titleKey)}</h3>
-              <p className="text-gray-600 text-sm leading-relaxed">{t(descKey)}</p>
+              <p className="text-gray-600 text-sm leading-relaxed text-justify">{t(descKey)}</p>
             </div>
           ))}
         </motion.div>

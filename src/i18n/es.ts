@@ -6,7 +6,7 @@
 export const es = {
   // Navigation
   'nav.home': 'Inicio',
-  'nav.why-guatemala': 'Por qué Guatemala',
+  'nav.why-guatemala': '¿Por qué Guatemala?',
   'nav.services': 'Servicios',
   'nav.sectors': 'Sectores de inversión',
   'nav.sections': 'Secciones de la página',
@@ -77,7 +77,6 @@ export const es = {
   'home.map.boxSubtitle': 'Explora datos actualizados sobre IED y oportunidades de inversión en Guatemala',
 
   // Why Guatemala Page / Section
-  'footer.description': 'Promovemos la inversión extranjera directa en Guatemala, conectando oportunidades globales con el potencial nacional.',
   'footer.quick-links': 'Enlaces Rápidos',
   'footer.contact': 'Contacto',
   'footer.follow': 'Síguenos en redes sociales',
@@ -139,10 +138,10 @@ export const es = {
   'why.hero.explore': 'Explorar ventajas',
   'why.hero.stats': 'Ver estadísticas',
   'why.nav.stats': 'En Números',
-  'why.nav.advantages': 'Ventajas',
-  'why.nav.map': 'Ubicación',
+  'why.nav.advantages': 'Ventajas competitivas',
+  'why.nav.map': 'Ubicación estratégica',
   'why.nav.parks': 'ZDEEP',
-  'why.nav.comparison': 'Comparativa',
+  'why.nav.comparison': 'Guatemala en perspectiva regional',
   'why.stats.title': 'Guatemala en cifras',
   'why.stats.subtitle': 'Datos clave que reflejan el potencial económico y las oportunidades de inversión en el país',
   'why.stats.source': 'Fuente: Banco de Guatemala',
@@ -202,7 +201,6 @@ export const es = {
   'about.vision.title': 'Visión',
   'about.vision.body': 'Ser reconocidos como la agencia de promoción de inversiones más efectiva de Centroamérica, posicionando a Guatemala como el destino preferido para la inversión extranjera directa en la región, gracias a nuestro servicio excepcional y resultados medibles.',
   'about.nav.services': 'Servicios',
-  'about.nav.benefits': 'Beneficios',
   'about.nav.authorities': 'Autoridades',
   'about.nav.team': 'Equipo',
   'about.nav.strategy': 'Estrategia Nacional',
@@ -213,7 +211,7 @@ export const es = {
   'about.authorities.subtitle': 'Liderazgo comprometido con la promoción de inversiones en Guatemala',
   'about.team.title': 'Agencia Nacional de Atracción de Inversión Extranjera Directa',
   'about.team.lead': 'Líder',
-  'about.team.subtitle': 'La Agencia se dedica proactivamente a la promoción de inversiones, inteligencia de inversión y asesoría técnica a inversionistas, trabajando en tres áreas clave: Inteligencia de Inversión, Promoción de Inversiones y Aftercare.',
+  'about.team.subtitle': 'ProGuatemala se dedica proactivamente a la promoción de inversiones, inteligencia de inversión y asesoría especializada para inversionistas extranjeros.',
   'about.strategy.title': 'Estrategia Nacional de Atracción de Inversión Extranjera Directa',
   'about.strategy.subtitle': 'Descarga nuestra estrategia completa para el desarrollo económico y la atracción de inversión extranjera directa en Guatemala',
   'about.strategy.download': 'Descargar Estrategia Nacional de Atracción de IED',
@@ -255,7 +253,8 @@ export const es = {
 
   // Contact
   'contact.hero.title': 'Contacto',
-  'contact.hero.subtitle': '¿Listo para hacer realidad tu proyecto de inversión en Guatemala? Nuestro equipo está aquí para acompañarte en cada paso',
+  'contact.hero.subtitle': '¿Listo para hacer realidad tu proyecto de inversión en Guatemala?',
+  'contact.hero.description': 'En ProGuatemala te acompañamos desde la exploración inicial hasta la instalación y reinversión, brindándote atención personalizada y orientación institucional para avanzar en cada etapa de tu proyecto.',
   'contact.hero.advisor': 'Habla con un asesor',
   'contact.form.title': 'Nosotros te contactamos',
   'contact.form.subtitle': 'Completa el formulario y uno de nuestros especialistas se comunicará contigo para brindarte información personalizada.',
@@ -370,7 +369,7 @@ export const es = {
   'sectors.hero.explore': 'Explora cada sector',
   'sectors.hero.download': 'Descargar Estrategia Nacional de Atracción de IED',
   'sectors.cta.title': '¿Interesado en algún sector específico?',
-  'sectors.cta.subtitle': 'Nuestros especialistas pueden proporcionarte información detallada sobre cada uno de los sectores priorizados, análisis de mercado y conectarte con las oportunidades más relevantes según tu horizonte de inversión.',
+  'sectors.cta.subtitle': 'Explorar el potencial de Guatemala como destino estratégico de inversión. Nuestro equipo de especialistas te brinda información sectorial, análisis de mercado y orientación especializada para conocer las condiciones y el entorno de negocios del país.',
   'sectors.cta.download': 'Descargar estrategia sectorial completa',
   'sectors.cta.specialist': 'Habla con un especialista sectorial',
   'sectors.dashboard.name': 'Sectores Estratégicos',
@@ -469,7 +468,6 @@ export const es = {
   // --- Submenu de la pestaña Sectores ---
   'nav.sectors.strategic': 'Sectores Estratégicos',
   'nav.sectors.rutaChip': 'Ruta del Chip',
-  'nav.sectors.dashboard': 'Tablero',
   'nav.sectors.opportunityMap': 'Mapa de oportunidades',
 
   // --- Sección Ruta del Chip (página de Sectores) ---

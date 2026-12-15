@@ -31,9 +31,17 @@ export default function HeroSection() {
                 initial={{ y: 30, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ delay: 0.6, duration: 0.8 }}
-                className="text-xl md:text-2xl text-white max-w-4xl mx-auto mb-8"
+                className="text-xl md:text-2xl text-white max-w-4xl mx-auto mb-4"
               >
                 {t('contact.hero.subtitle')}
+              </motion.p>
+              <motion.p
+                initial={{ y: 30, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+                transition={{ delay: 0.75, duration: 0.8 }}
+                className="text-base md:text-lg text-white/90 max-w-3xl mx-auto mb-8 leading-relaxed"
+              >
+                {t('contact.hero.description')}
               </motion.p>
       </div>
     </section>
