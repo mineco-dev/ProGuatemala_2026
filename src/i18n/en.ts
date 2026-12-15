@@ -138,10 +138,9 @@ export const en = {
   'why.hero.subtitle': 'Discover the competitive advantages that make Guatemala the most attractive investment destination in Central America',
   'why.hero.explore': 'Explore advantages',
   'why.hero.stats': 'View statistics',
-  'why.nav.stats': 'By the Numbers',
+  'why.nav.stats': 'By the numbers',
   'why.nav.advantages': 'Competitive advantages',
   'why.nav.map': 'Strategic location',
-  'why.nav.parks': 'ZDEEP',
   'why.nav.comparison': 'Guatemala in regional perspective',
   'why.stats.title': 'Guatemala in Figures',
   'why.stats.subtitle': "Key figures that reflect the country's economic potential and investment opportunities",
@@ -204,7 +203,7 @@ export const en = {
   'about.nav.services': 'Services',
   'about.nav.authorities': 'Leadership',
   'about.nav.team': 'Team',
-  'about.nav.strategy': 'National Strategy',
+  'about.nav.strategy': 'National strategy',
   'about.services.title': 'Our Services',
   'about.values.title': 'Our Values',
   'about.values.subtitle': 'The principles that guide our daily work',
@@ -467,9 +466,9 @@ export const en = {
   'why.map.layer.zdeep': 'ZDEEP',
 
   // --- Sectors tab submenu ---
-  'nav.sectors.strategic': 'Strategic Sectors',
+  'nav.sectors.strategic': 'Strategic sectors',
   'nav.sectors.rutaChip': 'Chip Route',
-  'nav.sectors.opportunityMap': 'Opportunity Map',
+  'nav.sectors.opportunityMap': 'Opportunity map',
 
   // --- Ruta del Chip section (Sectors page) ---
   'rutaChip.sectionTitle': 'Ruta del Chip',

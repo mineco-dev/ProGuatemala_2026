@@ -50,9 +50,9 @@ export const guatemalaAdvantages: HomeAdvantage[] = [
       'home.advantages.regimes.detail3',
     ],
     // Sin PDF publicado aun para "Regimenes especiales": en lugar del
-    // documento, el boton lleva a la seccion de parques y zonas francas.
+    // documento, el boton lleva a la pagina de ZDEEP, que no esta en el menu.
     docUrl: {},
-    linkTo: '/why-guatemala#why-parques',
+    linkTo: '/zdeep',
   },
   {
     id: 'guia-aspectos-laborales',

@@ -340,7 +340,7 @@ export const buildKnowledgeBase = (language: Language): KnowledgeEntry[] => {
       body: (park.overview || park.description) + section(label.highlights, park.highlights),
       keywords: [park.title, ...TOPIC_KEYWORDS.park],
       related: park.highlights,
-      link: '/why-guatemala',
+      link: '/zdeep',
     });
   }
 
@@ -353,7 +353,7 @@ export const buildKnowledgeBase = (language: Language): KnowledgeEntry[] => {
       10,
     )}`,
     keywords: [...TOPIC_KEYWORDS.park],
-    link: '/why-guatemala',
+    link: '/zdeep',
   });
 
   entries.push({

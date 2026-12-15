@@ -137,10 +137,9 @@ export const es = {
   'why.hero.subtitle': 'Descubre las ventajas competitivas que posicionan a Guatemala como el destino de inversión más atractivo de Centroamérica',
   'why.hero.explore': 'Explorar ventajas',
   'why.hero.stats': 'Ver estadísticas',
-  'why.nav.stats': 'En Números',
+  'why.nav.stats': 'En números',
   'why.nav.advantages': 'Ventajas competitivas',
   'why.nav.map': 'Ubicación estratégica',
-  'why.nav.parks': 'ZDEEP',
   'why.nav.comparison': 'Guatemala en perspectiva regional',
   'why.stats.title': 'Guatemala en cifras',
   'why.stats.subtitle': 'Datos clave que reflejan el potencial económico y las oportunidades de inversión en el país',
@@ -203,7 +202,7 @@ export const es = {
   'about.nav.services': 'Servicios',
   'about.nav.authorities': 'Autoridades',
   'about.nav.team': 'Equipo',
-  'about.nav.strategy': 'Estrategia Nacional',
+  'about.nav.strategy': 'Estrategia nacional',
   'about.services.title': 'Nuestros Servicios',
   'about.values.title': 'Nuestros Valores',
   'about.values.subtitle': 'Los principios que guían nuestro trabajo diario',
@@ -466,7 +465,7 @@ export const es = {
   'why.map.layer.zdeep': 'ZDEEP',
 
   // --- Submenu de la pestaña Sectores ---
-  'nav.sectors.strategic': 'Sectores Estratégicos',
+  'nav.sectors.strategic': 'Sectores estratégicos',
   'nav.sectors.rutaChip': 'Ruta del Chip',
   'nav.sectors.opportunityMap': 'Mapa de oportunidades',
 

@@ -40,11 +40,10 @@ const Header: React.FC = () => {
       name: t('nav.why-guatemala'),
       href: '/why-guatemala',
       sections: [
-        { id: 'why-estadisticas', name: t('why.stats.title') },
-        { id: 'advantages-grid', name: t('why.advantages.title') },
-        { id: 'stats-grid', name: t('why.map.title') },
-        { id: 'why-parques', name: t('why.parks.title') },
-        { id: 'why-comparativa', name: t('why.comparison.title') },
+        { id: 'why-estadisticas', name: t('why.nav.stats') },
+        { id: 'advantages-grid', name: t('why.nav.advantages') },
+        { id: 'stats-grid', name: t('why.nav.map') },
+        { id: 'why-comparativa', name: t('why.nav.comparison') },
       ],
     },
     {
