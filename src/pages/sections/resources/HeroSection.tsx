@@ -49,12 +49,6 @@ export default function HeroSection() {
           >
             {t('resources.hero.explore')}
           </button>
-          <button
-            onClick={() => smoothScrollTo('catalogo-recursos')}
-            className="border border-white text-white hover:bg-white hover:text-primary-500 font-semibold px-8 py-4 rounded-lg transition-all duration-200"
-          >
-            {t('resources.hero.guides')}
-          </button>
         </motion.div>
       </div>
     </section>

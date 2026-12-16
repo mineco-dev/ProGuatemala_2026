@@ -19,7 +19,7 @@ export const en = {
   'home.hero.title': 'Guatemala, your next investment destination',
   'home.hero.highlight': 'now',
   'home.hero.subtitle': 'We accompany you at every stage of your investment with specialized services and the institutional support you need to grow.',
-  'home.hero.download': 'Download Investor Guide',
+  'home.hero.download': 'Guatemala Investment Overview',
   'home.hero.contact': 'Talk to an advisor',
   'home.hero.badge': 'The time',
   'home.hero.line1': 'to invest in',
@@ -171,9 +171,9 @@ export const en = {
   'gallery.zoomHint': 'Use the mouse wheel to zoom and drag to pan',
   'why.comparison.title': 'Guatemala in Regional Perspective',
   'why.comparison.subtitle': "Compare Guatemala's main economic and competitiveness indicators against other Central American countries (Indicators updated to 2025).",
-  'why.cta.title': 'Download the Investor Welcome Package',
-  'why.cta.subtitle': 'Get detailed data, economic indicators and everything you need to make the best investment decision.',
-  'why.cta.download': 'Download our Investor Welcome Package',
+  'why.cta.title': 'Guatemala, your ideal investment destination',
+  'why.cta.subtitle': "Discover Guatemala's potential through key data, economic indicators and strategic information that will help you evaluate opportunities and make informed decisions for your investment project.",
+  'why.cta.download': 'Guatemala Investment Overview',
   'why.cta.advisor': 'Talk to an advisor',
 
   // About
@@ -298,9 +298,8 @@ export const en = {
   // Resources
   'resources.hero.title': 'Resource',
   'resources.hero.highlight': 'Center',
-  'resources.hero.subtitle': 'Access guides, reports, studies, Chip Route documents and digital tools to inform your investment decisions',
+  'resources.hero.subtitle': 'Browse guides, reports, studies, Chip Route documents and digital tools with key information to guide your investment decisions.',
   'resources.hero.explore': 'Explore resources',
-  'resources.hero.guides': 'Download guides',
   'resources.newsletter.title': 'Stay Updated',
   'resources.newsletter.subtitle': 'Subscribe to receive the latest resources, studies and reports directly in your inbox.',
   'resources.newsletter.placeholder': 'Your email address',
@@ -358,7 +357,7 @@ export const en = {
   // Press
   'press.hero.title': 'Press',
   'press.hero.highlight': 'Room',
-  'press.hero.subtitle': 'Articles and columns from ProGuatemala on investment, strategic sectors and the Chip Route, published on the MINECO portal.',
+  'press.hero.subtitle': 'Stay informed about ProGuatemala\'s initiatives and activities. Explore our news and articles published on the Ministry of Economy portal.',
   'press.readArticle': 'Read article',
   'press.viewMore': 'See more on MINECO',
 

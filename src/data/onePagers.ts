@@ -53,6 +53,13 @@ export const onePagers = {
     en: `${EN}/trifoliar/TRIFOLIAR PROGUATE 2026 INGLES.pdf`,
   }),
 
+  /**
+   * Bifoliar "5 razones para invertir en Guatemala". PENDIENTE: a la espera de
+   * que Luis comparta el PDF. Sin URL no se muestra en el catalogo; cuando
+   * llegue el documento se agregan aqui las rutas `es`/`en`.
+   */
+  fiveReasons: toUrls({}),
+
   /** One Pager Pais: el resumen de una pagina sobre Guatemala. */
   country: toUrls({
     es: `${ES}/ONE PAGER PAIS PROGUATEMALA 2026.pdf`,

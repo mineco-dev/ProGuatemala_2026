@@ -69,19 +69,31 @@ const GENERAL_DOCS: GeneralDoc[] = [
   {
     key: 'welcomePackage',
     category: 'institutional',
-    title: { es: 'Paquete de bienvenida (Trifoliar)', en: 'Welcome package (Trifold)' },
+    title: {
+      es: 'Guatemala Investment Overview (Trifoliar)',
+      en: 'Guatemala Investment Overview (Trifoliar)',
+    },
+  },
+  {
+    // Pendiente: aparece solo cuando `onePagers.fiveReasons` tenga URL.
+    key: 'fiveReasons',
+    category: 'institutional',
+    title: {
+      es: '5 razones para invertir en Guatemala (Bifoliar)',
+      en: '5 reasons to invest in Guatemala (Bifold)',
+    },
   },
   {
     key: 'country',
     category: 'institutional',
-    title: { es: 'One Pager País', en: 'Country One Pager' },
+    title: { es: 'Perfil País', en: 'Country Profile' },
   },
   {
     key: 'strategy',
     category: 'institutional',
     title: {
-      es: 'Estrategia Nacional de Atracción de Inversiones',
-      en: 'National Investment Attraction Strategy',
+      es: 'Estrategia Nacional de Atracción de Inversión Extranjera Directa',
+      en: 'National Strategy for Foreign Direct Investment Attraction',
     },
   },
   {

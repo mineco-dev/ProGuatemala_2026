@@ -170,9 +170,9 @@ export const es = {
   'gallery.zoomHint': 'Usa la rueda del ratón para acercar y arrastra para desplazarte',
   'why.comparison.title': 'Guatemala en perspectiva regional',
   'why.comparison.subtitle': 'Compara los principales indicadores económicos y de competitividad de Guatemala frente a otros países de Centroamérica (Indicadores actualizados a 2025).',
-  'why.cta.title': 'Descarga el Paquete de Bienvenida al Inversionista',
-  'why.cta.subtitle': 'Obtén datos detallados, indicadores económicos y toda la información que necesitas para tomar la mejor decisión de inversión.',
-  'why.cta.download': 'Descarga nuestro Paquete de Bienvenida al Inversionista',
+  'why.cta.title': 'Guatemala, su destino ideal para invertir',
+  'why.cta.subtitle': 'Conoce el potencial de Guatemala a través de datos clave, indicadores económicos e información estratégica que te permitirá evaluar oportunidades y tomar decisiones informadas para tu proyecto de inversión.',
+  'why.cta.download': 'Guatemala Investment Overview',
   'why.cta.advisor': 'Habla con un asesor',
 
   // About
@@ -297,9 +297,8 @@ export const es = {
   // Resources
   'resources.hero.title': 'Centro de',
   'resources.hero.highlight': 'Recursos',
-  'resources.hero.subtitle': 'Accede a guías, informes, estudios, documentos de la Ruta del Chip y herramientas digitales para informar tus decisiones de inversión',
+  'resources.hero.subtitle': 'Consulta guías, informes, estudios, documentos de la Ruta del Chip y herramientas digitales con información clave para orientar tus decisiones de inversión.',
   'resources.hero.explore': 'Explorar recursos',
-  'resources.hero.guides': 'Descargar guías',
   'resources.newsletter.title': 'Mantente Actualizado',
   'resources.newsletter.subtitle': 'Suscríbete para recibir los últimos recursos, estudios e informes directamente en tu correo electrónico.',
   'resources.newsletter.placeholder': 'Tu correo electrónico',
@@ -357,7 +356,7 @@ export const es = {
   // Press
   'press.hero.title': 'Sala de',
   'press.hero.highlight': 'Prensa',
-  'press.hero.subtitle': 'Notas y artículos de ProGuatemala sobre inversión, sectores estratégicos y la Ruta del Chip, publicados en el portal del MINECO.',
+  'press.hero.subtitle': 'Mantente informado sobre las iniciativas y actividades de ProGuatemala. Explora nuestras notas y artículos publicados en el portal del Ministerio de Economía.',
   'press.readArticle': 'Leer artículo',
   'press.viewMore': 'Ver más en MINECO',
 
