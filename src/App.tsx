@@ -10,6 +10,7 @@ import ChatBot from './components/ChatBot';
 
 const Home = lazy(() => import('./pages/Home'));
 const WhyGuatemala = lazy(() => import('./pages/WhyGuatemala'));
+const Zdeep = lazy(() => import('./pages/Zdeep'));
 const Services = lazy(() => import('./pages/Services'));
 const StrategicSectors = lazy(() => import('./pages/StrategicSectors'));
 const SectorDetail = lazy(() => import('./pages/SectorDetail'));
@@ -64,6 +65,7 @@ function App() {
                 <Routes>
                   <Route path="/" element={<Home />} />
                   <Route path="/why-guatemala" element={<WhyGuatemala />} />
+                  <Route path="/zdeep" element={<Zdeep />} />
                   <Route path="/services" element={<Services />} />
                   <Route path="/strategic-sectors" element={<StrategicSectors />} />
                   <Route path="/strategic-sectors/:sector" element={<SectorDetail />} />

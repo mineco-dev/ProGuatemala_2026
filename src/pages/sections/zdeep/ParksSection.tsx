@@ -13,11 +13,7 @@ export default function ParksSection() {
   const [activePark, setActivePark] = useState<Park | null>(null);
 
   return (
-    <section
-      id="why-parques"
-      className="py-16 scroll-mt-20"
-      style={{ background: '#11223B' }}
-    >
+    <section className="py-16" style={{ background: '#11223B' }}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold uppercase tracking-[0.12em] text-white mb-3">

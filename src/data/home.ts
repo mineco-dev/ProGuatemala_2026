@@ -49,8 +49,10 @@ export const guatemalaAdvantages: HomeAdvantage[] = [
       'home.advantages.regimes.detail2',
       'home.advantages.regimes.detail3',
     ],
-    // Sin PDF publicado aun para "Regimenes especiales": el boton se oculta.
+    // Sin PDF publicado aun para "Regimenes especiales": en lugar del
+    // documento, el boton lleva a la pagina de ZDEEP, que no esta en el menu.
     docUrl: {},
+    linkTo: '/zdeep',
   },
   {
     id: 'guia-aspectos-laborales',

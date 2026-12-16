@@ -25,6 +25,12 @@ export interface HomeAdvantage {
    * se oculta cuando falta el PDF del idioma activo.
    */
   docUrl: Partial<Localized<string>>;
+  /**
+   * Ruta interna a la que apunta el boton cuando el tema no tiene PDF: por
+   * ejemplo "Regimenes especiales", que lleva a la seccion de parques de "Por
+   * que Guatemala". Tiene prioridad sobre `docUrl`.
+   */
+  linkTo?: string;
 }
 
 export interface AdvantageHotspot {

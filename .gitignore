@@ -28,3 +28,6 @@ supabase
 /supabase
 
 /revision-textos
+# Imagenes fuente sin optimizar: solo se commitea la version reducida que
+# importa el sitio (p. ej. inicio/video-institucional-poster.jpg).
+/src/assets/images/inicio/THUMBNAIL VIDEO PAGINA PROGUATE.jpg

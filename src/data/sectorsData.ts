@@ -800,7 +800,7 @@ const COPY: Localized<SectorCopy[]> = {
     {
       name: 'Apparel and Textiles',
       description:
-        'Textile and garment industry meeting international standards',
+        'Textile and apparel industry built to international standards',
       highlights: ['Spinning', 'Weaving', 'Textile products', 'Garments'],
       growthLabel: 'Exports CAGR 2015–2025',
       exportsLabel: 'Exports 2025',

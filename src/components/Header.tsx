@@ -31,7 +31,6 @@ const Header: React.FC = () => {
       href: '/about',
       sections: [
         { id: 'about-servicios', name: t('about.nav.services') },
-        { id: 'about-beneficios', name: t('about.nav.benefits') },
         { id: 'about-autoridades', name: t('about.nav.authorities') },
         { id: 'equipo', name: t('about.nav.team') },
         { id: 'about-estrategia', name: t('about.nav.strategy') },
@@ -41,11 +40,10 @@ const Header: React.FC = () => {
       name: t('nav.why-guatemala'),
       href: '/why-guatemala',
       sections: [
-        { id: 'why-estadisticas', name: t('why.stats.title') },
-        { id: 'advantages-grid', name: t('why.advantages.title') },
-        { id: 'stats-grid', name: t('why.map.title') },
-        { id: 'why-parques', name: t('why.parks.title') },
-        { id: 'why-comparativa', name: t('why.comparison.title') },
+        { id: 'why-estadisticas', name: t('why.nav.stats') },
+        { id: 'advantages-grid', name: t('why.nav.advantages') },
+        { id: 'stats-grid', name: t('why.nav.map') },
+        { id: 'why-comparativa', name: t('why.nav.comparison') },
       ],
     },
     {
@@ -53,7 +51,6 @@ const Header: React.FC = () => {
       href: '/strategic-sectors',
       sections: [
         { id: 'sectores-estrategicos', name: t('nav.sectors.strategic') },
-        { id: 'sectores-dashboard', name: t('nav.sectors.dashboard') },
         { id: 'ruta-del-chip', name: t('nav.sectors.rutaChip') },
       ],
     },
