@@ -3,8 +3,8 @@ import { Download, MessageCircle } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { useAdvisorModal } from '@/contexts/AdvisorModalContext';
 import { onePagers } from '@/data/onePagers';
-import heroLoop from '@/assets/videos/video-institucional.mp4';
-import heroLoopPoster from '@/assets/images/inicio/hero-institucional-poster.jpg';
+import heroLoop from '@/assets/videos/hero-loop.mp4';
+import heroLoopPoster from '@/assets/images/inicio/hero-loop-poster.jpg';
 
 /**
  * Prueba: en lugar del banner horneado, un loop mudo del video institucional
@@ -65,7 +65,7 @@ export default function HeroSection() {
 
   return (
     <section className="relative w-full overflow-hidden flex items-center min-h-[560px] aspect-[8000/3030] bg-[#11223B]">
-      {/* Fondo: video institucional (~2:43) sin sonido y en bucle.
+      {/* Fondo: 16 segundos del video institucional, sin sonido y en bucle.
           `muted` + `playsInline` son obligatorios para que los navegadores lo
           dejen arrancar solo; mientras carga se ve el poster. El video corre
           siempre, incluso con "reducir movimiento" activo (decision del cliente). */}
