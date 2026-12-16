@@ -96,6 +96,7 @@ export const en = {
   'common.previous': 'Previous',
   'common.close': 'Close',
   'common.open': 'Open',
+  'common.scroll-top': 'Back to top',
   'common.search': 'Search',
   'common.filter': 'Filter',
   'common.all': 'All',

@@ -7,6 +7,7 @@ import Footer from './components/Footer';
 import GDPRBar from './components/GDPRBar';
 import LoadingScreen from './components/LoadingScreen';
 import ChatBot from './components/ChatBot';
+import ScrollToTopButton from './components/ScrollToTopButton';
 
 const Home = lazy(() => import('./pages/Home'));
 const WhyGuatemala = lazy(() => import('./pages/WhyGuatemala'));
@@ -83,6 +84,7 @@ function App() {
             <Footer />
             <GDPRBar />
             <ChatBot />
+            <ScrollToTopButton />
           </div>
         </Router>
       </AdvisorModalProvider>

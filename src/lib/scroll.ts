@@ -30,3 +30,41 @@ export function smoothScrollTo(id: string, offset = 80, duration = 300): void {
 
   requestAnimationFrame(step);
 }
+
+/**
+ * Desplazamiento animado hasta una posicion `y` absoluta del documento. Mismo
+ * easing que `smoothScrollTo`, pero sin depender de un elemento con id (lo usa
+ * la flecha de "desliza para ver mas" del hero).
+ *
+ * @param endY     posicion final en pixeles.
+ * @param duration duracion en milisegundos.
+ */
+export function smoothScrollToY(endY: number, duration = 500): void {
+  const startY = window.scrollY;
+  const distance = endY - startY;
+  if (distance === 0) return;
+  let startTime: number | null = null;
+
+  const easeOutCubic = (t: number) => 1 - (1 - t) ** 3;
+
+  const step = (timestamp: number) => {
+    if (startTime === null) startTime = timestamp;
+    const progress = Math.min((timestamp - startTime) / duration, 1);
+    window.scrollTo(0, startY + distance * easeOutCubic(progress));
+    if (progress < 1) requestAnimationFrame(step);
+  };
+
+  requestAnimationFrame(step);
+}
+
+/**
+ * Desplazamiento animado hasta el tope de la pagina. Mismo easing que
+ * `smoothScrollTo`, pero sin depender de un elemento destino (lo usa el boton
+ * flotante de "volver arriba").
+ *
+ * @param duration duracion en milisegundos.
+ */
+export function smoothScrollToTop(duration = 400): void {
+  if (window.scrollY <= 0) return;
+  smoothScrollToY(0, duration);
+}

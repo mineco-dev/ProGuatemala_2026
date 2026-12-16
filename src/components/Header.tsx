@@ -79,12 +79,12 @@ const Header: React.FC = () => {
           {/* Logo (pegado a la izquierda) */}
           <div className="flex-1 min-w-0 flex justify-start">
             <Link to="/" className="flex items-center shrink-0">
-              <BrandLogos variant="white" imgClassName="h-20 sm:h-24 w-auto" className="gap-3 sm:gap-4" />
+              <BrandLogos variant="white" imgClassName="h-16 min-[1360px]:h-14 min-[1600px]:h-20 w-auto" className="gap-3 sm:gap-4" />
             </Link>
           </div>
 
           {/* Desktop Navigation (centrado real entre los dos lados de igual ancho) */}
-          <div className="hidden lg:flex shrink-0 items-center space-x-1">
+          <div className="hidden min-[1360px]:flex shrink-0 items-center space-x-1">
             {navigation.map((item) =>
               item.sections ? (
                 <div key={item.name} className="relative group">
@@ -165,7 +165,7 @@ const Header: React.FC = () => {
             
             <button
               onClick={() => setIsMenuOpen(!isMenuOpen)}
-              className="lg:hidden p-2 rounded-md text-white/90 hover:bg-white/10"
+              className="min-[1360px]:hidden p-2 rounded-md text-white/90 hover:bg-white/10"
             >
               {isMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>
@@ -178,7 +178,7 @@ const Header: React.FC = () => {
             initial={{ opacity: 0, height: 0 }}
             animate={{ opacity: 1, height: 'auto' }}
             exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden border-t border-white/10"
+            className="min-[1360px]:hidden border-t border-white/10"
           >
             <div className="py-4 space-y-1">
               {navigation.map((item) => (
