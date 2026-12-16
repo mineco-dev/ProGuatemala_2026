@@ -130,10 +130,7 @@ export default function HeroSection() {
             <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/15 ring-1 ring-white/40 transition-colors group-hover:bg-white/25">
               <Play className="h-4 w-4 fill-white text-white" strokeWidth={0} />
             </span>
-            <span className="text-sm sm:text-base font-bold text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.5)]">
-              {t('home.hero.videoTitle')}
-            </span>
-            <span className="text-xs sm:text-sm text-accent-500 transition-colors group-hover:text-accent-600">
+            <span className="text-sm sm:text-base font-semibold text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.5)]">
               {t('home.hero.videoWatch')}
             </span>
           </button>

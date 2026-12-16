@@ -32,7 +32,7 @@ export const es = {
   'home.cta.info': 'Solicitar información',
 
   'home.hero.videoTitle': 'Conoce ProGuatemala',
-  'home.hero.videoWatch': 'ver video',
+  'home.hero.videoWatch': 'Ver video',
   'home.hero.videoCaption': 'Video institucional: Descubre por qué Guatemala es tu mejor destino de inversión',
   'home.advantages.badge': '🇬🇹 Ventajas Competitivas',
   'home.advantages.title': '¿Cómo invertir en Guatemala?',

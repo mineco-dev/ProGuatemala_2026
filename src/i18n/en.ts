@@ -33,7 +33,7 @@ export const en = {
 
   // Home Section
   'home.hero.videoTitle': 'Get to know ProGuatemala',
-  'home.hero.videoWatch': 'watch video',
+  'home.hero.videoWatch': 'Watch video',
   'home.hero.videoCaption': 'Institutional video: Discover why Guatemala is your best investment destination',
   'home.advantages.badge': '🇬🇹 Competitive Advantages',
   'home.advantages.title': 'A Guide to Your Investment in Guatemala',
