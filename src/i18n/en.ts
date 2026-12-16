@@ -32,7 +32,7 @@ export const en = {
   'home.cta.info': 'Request information',
 
   // Home Section
-  'home.hero.videoTitle': 'Get to know ProGuatemala',
+  'home.hero.videoTitle': 'Get to know Guatemala',
   'home.hero.videoWatch': 'Watch video',
   'home.hero.videoCaption': 'Institutional video: Discover why Guatemala is your best investment destination',
   'home.advantages.badge': '🇬🇹 Competitive Advantages',

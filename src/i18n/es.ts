@@ -31,7 +31,7 @@ export const es = {
   'home.cta.subtitle': 'Asesoría gratuita y personalizada para empresas extranjeras que evalúan invertir en Guatemala, con información y orientación para facilitar el establecimiento de sus operaciones en el país.',
   'home.cta.info': 'Solicitar información',
 
-  'home.hero.videoTitle': 'Conoce ProGuatemala',
+  'home.hero.videoTitle': 'Conoce Guatemala',
   'home.hero.videoWatch': 'Ver video',
   'home.hero.videoCaption': 'Video institucional: Descubre por qué Guatemala es tu mejor destino de inversión',
   'home.advantages.badge': '🇬🇹 Ventajas Competitivas',
