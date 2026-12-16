@@ -8,6 +8,12 @@ import { smoothScrollTo } from '@/lib/scroll';
 export interface SectionNavItem {
   id: string;
   label: TranslationKey;
+  /**
+   * El fondo de la seccion (verde, morado, etc.) deja ilegible el texto con
+   * `mix-blend-difference` (tira a un tono sucio). En esas secciones el menu usa
+   * blanco solido con una sombra sutil en vez de la mezcla.
+   */
+  solidWhite?: boolean;
 }
 
 interface SectionNavProps {
@@ -56,13 +62,19 @@ export default function SectionNav({ sections }: SectionNavProps) {
 
   if (sections.length === 0) return null;
 
+  // Sobre fondos de color (verde, morado…) se desactiva la mezcla y se usa
+  // blanco solido con sombra, que la mezcla deja ilegible.
+  const activeIsSolidWhite = sections.some((section) => section.id === active && section.solidWhite);
+
   return (
     <motion.nav
       initial={{ opacity: 0, x: -12 }}
       animate={{ opacity: 1, x: 0 }}
       transition={{ duration: 0.35, ease: 'easeOut' }}
       aria-label={t('nav.sections')}
-      className="fixed left-4 top-28 z-40 hidden mix-blend-difference lg:block"
+      className={`fixed left-4 top-28 z-40 hidden lg:block ${
+        activeIsSolidWhite ? 'drop-shadow-[0_1px_3px_rgba(0,0,0,0.7)]' : 'mix-blend-difference'
+      }`}
     >
       <ul className="flex flex-col text-white">
         {sections.map((section, index) => {

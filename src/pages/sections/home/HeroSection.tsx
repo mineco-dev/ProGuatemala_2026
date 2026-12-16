@@ -1,10 +1,13 @@
-import { useEffect, useRef } from 'react';
-import { Download, MessageCircle } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { Download, MessageCircle, Play } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 import { useAdvisorModal } from '@/contexts/AdvisorModalContext';
 import { onePagers } from '@/data/onePagers';
+import VideoModal from '@/components/ui/VideoModal';
 import heroLoop from '@/assets/videos/hero-loop.mp4';
 import heroLoopPoster from '@/assets/images/inicio/hero-loop-poster.jpg';
+import institutionalVideo from '@/assets/videos/video-institucional.mp4';
+import institutionalPoster from '@/assets/images/inicio/hero-institucional-poster.jpg';
 
 /**
  * Prueba: en lugar del banner horneado, un loop mudo del video institucional
@@ -16,6 +19,7 @@ export default function HeroSection() {
   const { t, language } = useLanguage();
   const { open: openAdvisorModal } = useAdvisorModal();
   const videoRef = useRef<HTMLVideoElement>(null);
+  const [videoOpen, setVideoOpen] = useState(false);
 
   // React no refleja de forma fiable la *propiedad* `muted` en el DOM (solo el
   // atributo), asi que el navegador cree que el video tiene sonido y bloquea el
@@ -64,6 +68,7 @@ export default function HeroSection() {
   }, []);
 
   return (
+    <>
     <section className="relative w-full overflow-hidden flex items-center min-h-[560px] aspect-[8000/3030] bg-[#11223B]">
       {/* Fondo: 16 segundos del video institucional, sin sonido y en bucle.
           `muted` + `playsInline` son obligatorios para que los navegadores lo
@@ -115,8 +120,35 @@ export default function HeroSection() {
               {t('home.hero.contact')}
             </button>
           </div>
+
+          {/* Enlace con icono de play: abre el modal con el video institucional. */}
+          <button
+            type="button"
+            onClick={() => setVideoOpen(true)}
+            className="group mt-5 inline-flex items-center gap-2.5 rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+          >
+            <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/15 ring-1 ring-white/40 transition-colors group-hover:bg-white/25">
+              <Play className="h-4 w-4 fill-white text-white" strokeWidth={0} />
+            </span>
+            <span className="text-sm sm:text-base font-bold text-white drop-shadow-[0_1px_6px_rgba(0,0,0,0.5)]">
+              {t('home.hero.videoTitle')}
+            </span>
+            <span className="text-xs sm:text-sm text-accent-500 transition-colors group-hover:text-accent-600">
+              {t('home.hero.videoWatch')}
+            </span>
+          </button>
         </div>
       </div>
     </section>
+
+      <VideoModal
+        isOpen={videoOpen}
+        onClose={() => setVideoOpen(false)}
+        src={institutionalVideo}
+        poster={institutionalPoster}
+        title={t('home.hero.videoTitle')}
+        description={t('home.hero.videoCaption')}
+      />
+    </>
   );
 }

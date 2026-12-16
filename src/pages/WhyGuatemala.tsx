@@ -14,7 +14,7 @@ const SECTIONS: SectionNavItem[] = [
   { id: 'why-estadisticas', label: 'why.nav.stats' },
   { id: 'advantages-grid', label: 'why.nav.advantages' },
   { id: 'stats-grid', label: 'why.nav.map' },
-  { id: 'why-comparativa', label: 'why.nav.comparison' },
+  { id: 'why-comparativa', label: 'why.nav.comparison', solidWhite: true },
 ];
 
 export default function WhyGuatemala() {

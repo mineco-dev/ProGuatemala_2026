@@ -32,7 +32,7 @@ export default function AdvantagesSection() {
           transition={{ duration: 0.6 }}
           className="text-center mb-14"
         >
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold mb-5 tracking-tight" style={{ color: '#2BB9DB' }}>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold uppercase mb-5 tracking-tight" style={{ color: '#2BB9DB' }}>
             {t('home.advantages.title')}
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed">

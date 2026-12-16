@@ -32,6 +32,8 @@ export const en = {
   'home.cta.info': 'Request information',
 
   // Home Section
+  'home.hero.videoTitle': 'Get to know ProGuatemala',
+  'home.hero.videoWatch': 'watch video',
   'home.hero.videoCaption': 'Institutional video: Discover why Guatemala is your best investment destination',
   'home.advantages.badge': '🇬🇹 Competitive Advantages',
   'home.advantages.title': 'A Guide to Your Investment in Guatemala',
@@ -139,7 +141,7 @@ export const en = {
   'why.hero.subtitle': 'Discover the competitive advantages that make Guatemala the most attractive investment destination in Central America',
   'why.hero.explore': 'Explore advantages',
   'why.hero.stats': 'View statistics',
-  'why.nav.stats': 'By the numbers',
+  'why.nav.stats': 'Guatemala in Figures',
   'why.nav.advantages': 'Competitive advantages',
   'why.nav.map': 'Strategic location',
   'why.nav.comparison': 'Guatemala in regional perspective',

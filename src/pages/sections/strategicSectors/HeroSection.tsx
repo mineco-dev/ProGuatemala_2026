@@ -60,7 +60,7 @@ export default function HeroSection() {
             href={onePagers.strategy[language]}
             target="_blank"
             rel="noopener noreferrer"
-            className="border border-white text-white hover:bg-white hover:text-sector-6 font-semibold px-8 py-4 rounded-lg transition-all duration-200 flex items-center justify-center"
+            className="border border-white text-white hover:bg-white hover:text-primary-500 font-semibold px-8 py-4 rounded-lg transition-all duration-200 flex items-center justify-center"
           >
             {t('sectors.hero.download')}
           </a>
